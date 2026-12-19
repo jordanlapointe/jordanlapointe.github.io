@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yearly H3C maintenance — Jordan LaPointe</title>
+  <meta name="description" content="Illustrated one-hour yearly maintenance walkthrough for the Bambu Lab H3C: replace the chamber air filter and check the wiper, silicone socks and PTFE tubes.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="/3d/style.css?v=94a07608">
+</head>
+<body>
+  <main class="page">
+    <p class="crumbs"><a href="/">Jordan LaPointe</a> › <a href="/3d/">3D printing</a> › Yearly</p>
+
+    <h1>Yearly maintenance</h1>
+    <p class="lede">Swap the air filter and replace the soft parts that wear out slowly. The yearly date usually lands on a quarterly one, so do the <a href="/3d/quarterly/">every-3-months walkthrough</a> the same day.</p>
+    <ul class="meta">
+      <li>About 1 hour</li>
+      <li>Every year, or ~1,440 print hours</li>
+      <li>5 steps</li>
+    </ul>
+
+    <div class="note">
+      <p><strong>Order parts a month ahead.</strong> You'll want a new H3C air filter on hand, and it's worth having a nozzle wiper, a set of silicone socks and a length of PTFE tube in case the checks below turn up wear.</p>
+    </div>
+
+    <h2>You'll need</h2>
+    <ul class="tools">
+      <li>New chamber air filter</li>
+      <li>Hex keys and screwdriver from the toolbox</li>
+      <li>Spare nozzle wiper and silicone socks</li>
+      <li>Spare PTFE tube and a tube cutter or sharp blade</li>
+      <li>Tweezers</li>
+      <li>Flashlight</li>
+      <li>Bag for the old filter</li>
+    </ul>
+
+    <div class="note warn">
+      <p><strong>Before you start:</strong> let the bed and hotends cool, then switch off and unplug the printer. Every step here is done cold.</p>
+    </div>
+
+    <ol class="steps">
+      <li class="step">
+        <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Replace the chamber air filter</h3><span class="time">~15 min</span></div>
+        <figure>
+          <svg class="ill" viewBox="0 0 480 236" role="img" aria-label="Slide the old, darkened filter out of its housing and slide the new one in, with its airflow arrow matching the housing.">
+            <rect class="o surface" x="150" y="40" width="180" height="120" rx="12"/>
+            <rect class="o soft" x="166" y="56" width="148" height="88" rx="6"/>
+            <text class="t-s" x="240" y="104" text-anchor="middle">filter housing</text>
+            <g transform="translate(20 70)">
+              <rect class="o metal-dk" x="0" y="0" width="108" height="76" rx="6"/>
+              <rect class="residue" x="8" y="8" width="92" height="60" rx="3" opacity="0.65"/>
+              <path class="l-ink" stroke-width="1.5" opacity="0.5" d="M20 8 V68 M32 8 V68 M44 8 V68 M56 8 V68 M68 8 V68 M80 8 V68 M92 8 V68"/>
+            </g>
+            <path class="l-warm" stroke-width="3" d="M150 108 L136 108"/><path class="warm" d="M128 108 L139 102.5 L139 113.5 Z"/>
+            <text class="t-b" x="74" y="176" text-anchor="middle">Old filter out</text>
+            <text class="t-s" x="74" y="194" text-anchor="middle">dark, smells of fumes</text>
+            <g transform="translate(352 70)">
+              <rect class="o metal" x="0" y="0" width="108" height="76" rx="6"/>
+              <rect class="surface" x="8" y="8" width="92" height="60" rx="3"/>
+              <path class="l-line" stroke-width="1.5" d="M20 8 V68 M32 8 V68 M44 8 V68 M56 8 V68 M68 8 V68 M80 8 V68 M92 8 V68"/>
+              <path class="l-blue" stroke-width="3" d="M36 38 H66"/><path class="blue" d="M74 38 L63 32.5 L63 43.5 Z"/>
+            </g>
+            <path class="l-warm" stroke-width="3" d="M344 108 L338 108"/><path class="warm" d="M330 108 L341 102.5 L341 113.5 Z"/>
+            <text class="t-b" x="406" y="176" text-anchor="middle">New filter in</text>
+            <text class="t-s" x="406" y="194" text-anchor="middle">airflow arrow matches</text>
+            <text class="t-s" x="240" y="226" text-anchor="middle">simplified: see Bambu's photos for where the housing is</text>
+          </svg>
+          <figcaption>The filter is rated for about 1,440 print hours. A smell during ABS or ASA prints means it's spent.</figcaption>
+        </figure>
+        <ol class="do">
+          <li>Find the air filter housing and open its cover, following Bambu's guide.</li>
+          <li>Slide the old filter out and put it straight into a bag. It holds the fumes and fine particles it caught.</li>
+          <li>Vacuum or wipe out any dust inside the housing.</li>
+          <li>Slide the new filter in the same way round. If it's marked with an airflow arrow, match the one on the housing.</li>
+          <li>Close the cover until it sits flush. A gap lets unfiltered air leak past.</li>
+          <li>If the printer tracks filter life, reset it in its maintenance settings once it's back on.</li>
+        </ol>
+        <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/replace-air-filter">Bambu's H3C air filter replacement guide</a></p>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Check the nozzle wiper and purge wiper</h3><span class="time">~10 min</span></div>
+        <figure>
+          <svg class="ill" viewBox="0 0 480 220" role="img" aria-label="A good wiper has an even, springy edge. A worn one has a torn, flattened or melted edge and needs replacing.">
+            <rect class="o metal-dk" x="40" y="120" width="160" height="30" rx="5"/>
+            <path class="o surface" d="M52 120 V70 H188 V120 Z"/>
+            <path class="l-sub" stroke-width="2" d="M60 70 V112 M72 70 V112 M84 70 V112 M96 70 V112 M108 70 V112 M120 70 V112 M132 70 V112 M144 70 V112 M156 70 V112 M168 70 V112 M180 70 V112"/>
+            <g transform="translate(120 184)"><circle class="good" r="11"/><path class="l-on" stroke-width="2.5" d="M-5 0.5 l3.5 3.5 l6.5 -7.5"/></g>
+            <text class="t-b" x="120" y="44" text-anchor="middle">Even and springy</text>
+            <text class="t-s" x="120" y="212" text-anchor="middle">keep</text>
+            <path class="l-line" stroke-width="2" d="M240 16 V204"/>
+            <rect class="o metal-dk" x="280" y="120" width="160" height="30" rx="5"/>
+            <path class="o surface" d="M292 120 V82 L304 92 L314 74 L330 96 L340 100 H360 L372 80 L384 98 L398 88 L410 100 L428 90 V120 Z"/>
+            <g class="residue"><path d="M338 100 q11 -8 22 0 v6 h-22 Z"/><circle cx="398" cy="102" r="4"/></g>
+            <g transform="translate(360 184)"><circle class="bad" r="11"/><path class="l-on" stroke-width="2.5" d="M-4 -4 L4 4 M4 -4 L-4 4"/></g>
+            <text class="t-b" x="360" y="44" text-anchor="middle">Torn, flat or melted</text>
+            <text class="t-s" x="360" y="212" text-anchor="middle">replace</text>
+          </svg>
+          <figcaption>A worn wiper leaves blobs on the nozzle, which show up as zits and failed first layers.</figcaption>
+        </figure>
+        <ol class="do">
+          <li>With a flashlight, look at the nozzle wiper pad and the purge wiper.</li>
+          <li>Pick off any stuck filament with tweezers.</li>
+          <li>If the edge is torn, flattened, hardened or melted, replace it with a spare.</li>
+        </ol>
+        <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/periodic-maintenance">Bambu's H3C regular maintenance guide</a></p>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Check the silicone socks on every PrintTool</h3><span class="time">~15 min</span></div>
+        <figure>
+          <svg class="ill" viewBox="0 0 480 236" role="img" aria-label="A good silicone sock fits snugly around the heater block. A torn, stiff or loose sock should be replaced.">
+            <g transform="translate(-120 14)">
+              <rect class="o metal" x="200" y="0" width="80" height="50" rx="6"/>
+              <path class="l-metal-dk" stroke-width="3" d="M208 12 H272 M208 24 H272 M208 36 H272"/>
+              <rect class="o metal-dk" x="229" y="50" width="22" height="12"/>
+              <rect class="o blue-soft" x="200" y="62" width="80" height="50" rx="12"/>
+              <path class="o brass" d="M226 112 H254 L246 132 H234 Z"/>
+              <rect class="o brass" x="236" y="132" width="8" height="7"/>
+            </g>
+            <g transform="translate(120 182)"><circle class="good" r="11"/><path class="l-on" stroke-width="2.5" d="M-5 0.5 l3.5 3.5 l6.5 -7.5"/></g>
+            <text class="t-b" x="120" y="212" text-anchor="middle">Snug, soft, whole</text>
+            <text class="t-s" x="120" y="230" text-anchor="middle">keep</text>
+            <path class="l-line" stroke-width="2" d="M240 16 V220"/>
+            <g transform="translate(120 14)">
+              <rect class="o metal" x="200" y="0" width="80" height="50" rx="6"/>
+              <path class="l-metal-dk" stroke-width="3" d="M208 12 H272 M208 24 H272 M208 36 H272"/>
+              <rect class="o metal-dk" x="229" y="50" width="22" height="12"/>
+              <rect class="o metal-dk" x="206" y="66" width="68" height="42" rx="5"/>
+              <path class="o blue-soft" d="M196 62 H284 V96 L270 104 L262 92 L252 116 H210 L204 100 L196 106 Z"/>
+              <g class="residue"><circle cx="262" cy="108" r="3"/><circle cx="216" cy="88" r="2.5"/></g>
+              <path class="o brass" d="M226 112 H254 L246 132 H234 Z"/>
+              <rect class="o brass" x="236" y="132" width="8" height="7"/>
+            </g>
+            <g transform="translate(360 182)"><circle class="bad" r="11"/><path class="l-on" stroke-width="2.5" d="M-4 -4 L4 4 M4 -4 L-4 4"/></g>
+            <text class="t-b" x="360" y="212" text-anchor="middle">Torn, stiff or loose</text>
+            <text class="t-s" x="360" y="230" text-anchor="middle">replace</text>
+          </svg>
+          <figcaption>The sock keeps the heater block's temperature steady and stops filament sticking to it.</figcaption>
+        </figure>
+        <ol class="do">
+          <li>Look at the silicone sock on each PrintTool, including the ones parked in the rack.</li>
+          <li>Squeeze it gently. It should be soft and grip the heater block all round.</li>
+          <li>If it's torn, hard, crusted with filament or slides around, pull it off and push a new one on until it seats fully.</li>
+        </ol>
+        <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/periodic-maintenance">Bambu's H3C regular maintenance guide</a></p>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Check every PTFE tube end to end</h3><span class="time">~15 min</span></div>
+        <figure>
+          <svg class="ill" viewBox="0 0 480 220" role="img" aria-label="Look into each PTFE tube's ends. A round, smooth opening is fine; an oval, grooved or flared end needs replacing.">
+            <path class="l-ink" stroke-width="15" d="M20 60 H150"/>
+            <path class="l-surface" stroke-width="10" d="M20 60 H150"/>
+            <path class="l-ink" stroke-width="15" d="M20 150 H150"/>
+            <path class="l-surface" stroke-width="10" d="M20 150 H150"/>
+            <path class="l-sub" stroke-width="1.5" d="M154 60 L196 60 M154 150 L196 150"/>
+            <g transform="translate(230 60)">
+              <circle class="o surface" r="30"/>
+              <circle class="o soft" r="12"/>
+            </g>
+            <g transform="translate(290 60)"><circle class="good" r="11"/><path class="l-on" stroke-width="2.5" d="M-5 0.5 l3.5 3.5 l6.5 -7.5"/></g>
+            <text class="t-b" x="312" y="56">Round, smooth</text>
+            <text class="t-s" x="312" y="74">fine</text>
+            <g transform="translate(230 150)">
+              <circle class="o surface" r="30"/>
+              <ellipse class="o soft" rx="18" ry="10" transform="rotate(-20)"/>
+              <path class="l-residue" stroke-width="2" d="M-12 -2 L-6 8 M2 -8 L8 2"/>
+            </g>
+            <g transform="translate(290 150)"><circle class="bad" r="11"/><path class="l-on" stroke-width="2.5" d="M-4 -4 L4 4 M4 -4 L-4 4"/></g>
+            <text class="t-b" x="312" y="146">Oval or grooved</text>
+            <text class="t-s" x="312" y="164">cut back or replace</text>
+            <text class="t-s" x="20" y="200">look into both ends of each tube</text>
+          </svg>
+          <figcaption>Filament slowly wears a groove inside the tube ends, which adds drag and causes loading failures.</figcaption>
+        </figure>
+        <ol class="do">
+          <li>Disconnect each PTFE tube between the AMS and the printer, one at a time so you don't mix them up.</li>
+          <li>Shine a light into both ends. The opening should be round and smooth.</li>
+          <li>Run the tube through your fingers, feeling for kinks, flat spots or cracks.</li>
+          <li>If an end is oval, grooved or flared and the tube is long enough, cut a few millimetres off squarely. Otherwise replace it with a new tube cut to the same length.</li>
+          <li>Push each tube fully back into its fitting until it stops.</li>
+        </ol>
+        <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/ams_3h">Bambu's AMS 3H maintenance guide</a></p>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Restock for next year</h3><span class="time">~5 min</span></div>
+        <figure>
+          <svg class="ill" viewBox="0 0 480 204" role="img" aria-label="A parts box: air filter, nozzle wiper, silicone socks, cutter blade and PTFE tube, so next year's service is ready.">
+            <path class="o soft" d="M70 70 H410 L390 170 H90 Z"/>
+            <path class="o surface" d="M70 70 L100 40 H380 L410 70"/>
+            <g transform="translate(110 90)"><rect class="o metal" width="60" height="44" rx="4"/><path class="l-line" stroke-width="1.5" d="M12 6 V38 M24 6 V38 M36 6 V38 M48 6 V38"/></g>
+            <g transform="translate(186 98)"><rect class="o metal-dk" width="50" height="14" rx="3"/><path class="o surface" d="M4 0 V-16 H46 V0 Z"/></g>
+            <g transform="translate(256 92)"><rect class="o blue-soft" width="30" height="28" rx="7"/><rect class="o blue-soft" x="12" y="14" width="30" height="28" rx="7"/></g>
+            <path class="o metal" d="M312 132 L348 96 L362 102 L328 138 Z"/>
+            <path class="l-ink" stroke-width="10" d="M130 152 q80 -16 200 -4 q40 4 50 -12"/>
+            <path class="l-surface" stroke-width="6" d="M130 152 q80 -16 200 -4 q40 4 50 -12"/>
+            <text class="t-s" x="240" y="196" text-anchor="middle">filter · wiper · socks · cutter blade · PTFE tube</text>
+          </svg>
+          <figcaption>Having spares on hand turns a surprise failure into a five-minute swap.</figcaption>
+        </figure>
+        <ol class="do">
+          <li>Plug the printer back in and switch it on. Reset the filter counter if it has one.</li>
+          <li>Note which spares you used today and reorder them.</li>
+          <li>Set a reminder to order next year's air filter about a month before it's due.</li>
+        </ol>
+      </li>
+    </ol>
+
+    <div class="note">
+      <p><strong>All done.</strong> Run a small test print. If you haven't yet, do the <a href="/3d/quarterly/">every-3-months walkthrough</a> too.</p>
+    </div>
+
+    <nav class="pager">
+      <a href="/3d/quarterly/">‹ Every-3-months walkthrough</a>
+      <a href="/3d/">All maintenance ›</a>
+    </nav>
+
+    <footer>
+      <p>Condensed from Bambu Lab's official <a href="https://wiki.bambulab.com/en/h3c">H3C wiki</a>. Not affiliated with Bambu Lab. Illustrations are simplified diagrams, not to scale.</p>
+    </footer>
+  </main>
+</body>
+</html>
