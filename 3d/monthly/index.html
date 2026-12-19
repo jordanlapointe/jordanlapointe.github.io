@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monthly H3C maintenance — Jordan LaPointe</title>
+  <meta name="description" content="Illustrated one-hour monthly maintenance walkthrough for the Bambu Lab H3C: cold pull, X rail, cutter blades, cameras, AMS inlets and PTFE tubes.">
+  <link rel="stylesheet" href="/3d/style.css">
+</head>
+<body>
+  <main class="page">
+    <p class="crumbs"><a href="/">Jordan LaPointe</a> › <a href="/3d/">3D printing</a> › Monthly</p>
+
+    <h1>Monthly maintenance</h1>
+    <p class="lede">Five jobs that keep the nozzles clear, the motion smooth and the cameras seeing straight. Do the <a href="/3d/weekly/">weekly walkthrough</a> first if it's due the same day.</p>
+    <ul class="meta">
+      <li>About 1 hour</li>
+      <li>Every month, or ~120 print hours</li>
+      <li>5 steps</li>
+    </ul>
+
+    <h2>You'll need</h2>
+    <ul class="tools">
+      <li>A spool of PLA for the cold pull</li>
+      <li>Lubricant oil (in the toolbox, <em>not</em> grease)</li>
+      <li>Lint-free cloth and 70% isopropyl alcohol</li>
+      <li>Lens or screen cleaning wipe</li>
+      <li>Tweezers</li>
+      <li>Flashlight</li>
+      <li>Spare cutter blade and PTFE tube, in case</li>
+    </ul>
+
+    <div class="note warn">
+      <p><strong>Order matters.</strong> Step 1 needs the printer on. Switch it off and unplug it before steps 2 to 5.</p>
+    </div>
+
+    <ol class="steps">
+      <li class="step">
+        <div class="step-head"><h3>Cold pull your busiest PrintTools</h3><span class="time">~20 min</span></div>
+        <figure>
+          <svg viewBox="0 0 480 260" role="img" aria-label="Filament is pulled slowly up out of the cooled nozzle. A clean pointed tip means success; a tip with dark residue means repeat.">
+            <!-- nozzle cross-section -->
+            <rect x="70" y="130" width="100" height="60" rx="6" fill="#bfc6cc" stroke="#333" stroke-width="3"/>
+            <path d="M96 190 H144 L130 230 H110 Z" fill="#d4a24c" stroke="#333" stroke-width="3"/>
+            <rect x="112" y="130" width="16" height="96" fill="#fff" stroke="#333" stroke-width="1.5"/>
+            <!-- filament being pulled -->
+            <rect x="112" y="20" width="16" height="140" fill="#e9eef1" stroke="#333" stroke-width="2"/>
+            <path d="M120 20 V0" stroke="#333" stroke-width="2"/>
+            <path d="M150 110 V40" stroke="#c8691c" stroke-width="4" marker-end="url(#ma1)"/>
+            <text x="160" y="78" font-size="15" fill="#333">pull slowly</text>
+            <text x="160" y="96" font-size="13" fill="#666">once cooled</text>
+            <defs>
+              <marker id="ma1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c8691c"/></marker>
+            </defs>
+            <!-- results -->
+            <line x1="270" y1="20" x2="270" y2="240" stroke="#ddd" stroke-width="2"/>
+            <path d="M310 40 V170 L322 210 L334 170 V40 Z" fill="#e9eef1" stroke="#333" stroke-width="2.5"/>
+            <text x="322" y="236" font-size="15" fill="#333" text-anchor="middle">Clean tip</text>
+            <text x="322" y="254" font-size="13" fill="#666" text-anchor="middle">done</text>
+            <path d="M400 40 V170 L412 210 L424 170 V40 Z" fill="#e9eef1" stroke="#333" stroke-width="2.5"/>
+            <path d="M402 160 L412 200 L422 160 Z" fill="#5a3a1a"/>
+            <circle cx="406" cy="150" r="3" fill="#5a3a1a"/><circle cx="419" cy="144" r="2.5" fill="#5a3a1a"/>
+            <text x="412" y="236" font-size="15" fill="#333" text-anchor="middle">Dark residue</text>
+            <text x="412" y="254" font-size="13" fill="#666" text-anchor="middle">repeat</text>
+          </svg>
+          <figcaption>The cooled plug of filament drags old, burnt material out of the nozzle with it.</figcaption>
+        </figure>
+        <ol class="do">
+          <li>On the printer's screen, open <strong>Toolbox → Nozzle Cold Pull</strong>.</li>
+          <li>Choose the PrintTool you use most and the filament you'll pull with (PLA works well), and follow the temperature the printer suggests.</li>
+          <li>When asked, feed in more than 30 cm of filament. Let it purge, then wait for the nozzle to cool to the pull temperature.</li>
+          <li>Pull the filament out slowly and steadily, and look at the tip.</li>
+          <li>A clean, pointed tip means you're done. If it shows dark or colored residue, repeat.</li>
+          <li>Do the same for any other PrintTool that saw heavy use this month.</li>
+        </ol>
+        <div class="note"><p>Skip nozzles smaller than 0.4 mm. Always do a cold pull before switching a PrintTool to TPU. Running carbon or glass fiber filament? Cold pull every two spools instead of monthly.</p></div>
+        <label class="done"><input type="checkbox"><span>Cold pulls done, tips clean</span></label>
+        <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/nozzle-cold-pull-maintenance">Bambu's H3C cold pull guide</a></p>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><h3>Clean and oil the X rail</h3><span class="time">~15 min</span></div>
+        <div class="note"><p>Let everything cool, then switch off and unplug the printer.</p></div>
+        <figure>
+          <svg viewBox="0 0 480 260" role="img" aria-label="Wipe the X rail clean, add single drops of oil along it, then slide the toolhead end to end. No grease.">
+            <!-- step labels -->
+            <text x="20" y="28" font-size="14" fill="#3f6f8c" font-weight="600">1 Wipe</text>
+            <text x="180" y="28" font-size="14" fill="#3f6f8c" font-weight="600">2 One drop at a time</text>
+            <text x="20" y="168" font-size="14" fill="#3f6f8c" font-weight="600">3 Slide end to end</text>
+            <!-- rail top -->
+            <rect x="20" y="70" width="440" height="22" rx="4" fill="#bfc6cc" stroke="#333" stroke-width="3"/>
+            <path d="M24 81 H456" stroke="#9aa3aa" stroke-width="3"/>
+            <!-- cloth -->
+            <path d="M40 48 q20 -10 50 0 q10 14 0 22 h-50 q-10 -10 0 -22 Z" fill="#fff" stroke="#333" stroke-width="2"/>
+            <path d="M100 58 H150" stroke="#c8691c" stroke-width="3" stroke-dasharray="5 4"/>
+            <!-- drops -->
+            <g fill="#c8691c">
+              <path d="M200 46 q-7 11 0 14 q7 -3 0 -14 Z"/>
+              <path d="M270 46 q-7 11 0 14 q7 -3 0 -14 Z"/>
+              <path d="M340 46 q-7 11 0 14 q7 -3 0 -14 Z"/>
+              <path d="M410 46 q-7 11 0 14 q7 -3 0 -14 Z"/>
+            </g>
+            <!-- rail bottom with carriage -->
+            <rect x="20" y="200" width="440" height="22" rx="4" fill="#bfc6cc" stroke="#333" stroke-width="3"/>
+            <rect x="200" y="180" width="80" height="40" rx="6" fill="#fff" stroke="#333" stroke-width="3"/>
+            <text x="240" y="205" font-size="12" fill="#666" text-anchor="middle">toolhead</text>
+            <path d="M190 245 H60" stroke="#c8691c" stroke-width="3" marker-end="url(#ma2)"/><path d="M290 245 H420" stroke="#c8691c" stroke-width="3" marker-end="url(#ma2)"/>
+            <defs>
+              <marker id="ma2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c8691c"/></marker>
+            </defs>
+            <!-- no grease -->
+            <g transform="translate(400 150)">
+              <circle r="26" fill="#fff" stroke="#b3261e" stroke-width="3"/>
+              <text y="4" font-size="11" fill="#333" text-anchor="middle">grease</text>
+              <path d="M-18 -18 L18 18" stroke="#b3261e" stroke-width="3"/>
+            </g>
+          </svg>
+          <figcaption>Oil only on the X and Y axes. Grease attracts dust and gums up the rails.</figcaption>
+        </figure>
+        <ol class="do">
+          <li>Remove the AMS magnetic side cover to reach the X rail.</li>
+          <li>Wipe the old oil and dust off the rail with a lint-free cloth.</li>
+          <li>Add single drops of oil at even intervals along the rail. A few drops in total is plenty.</li>
+          <li>Slide the toolhead slowly from one end to the other several times to spread the oil.</li>
+          <li>Wipe off any excess, then put the side cover back.</li>
+        </ol>
+        <label class="done"><input type="checkbox"><span>X rail cleaned and oiled</span></label>
+        <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/lubricate-x-y-z-axis">Bambu's H3C XYZ lubrication guide</a></p>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><h3>Check the filament cutter blades</h3><span class="time">~10 min</span></div>
+        <figure>
+          <svg viewBox="0 0 480 220" role="img" aria-label="Compare filament ends: a clean flat cut means the blade is fine; a squashed or ragged end means replace the blade">
+            <!-- blade -->
+            <path d="M40 60 H150 L170 100 H40 Z" fill="#e9eef1" stroke="#333" stroke-width="3"/>
+            <path d="M150 60 L170 100" stroke="#3f6f8c" stroke-width="5"/>
+            <text x="100" y="130" font-size="15" fill="#333" text-anchor="middle">cutter blade</text>
+            <text x="100" y="148" font-size="13" fill="#666" text-anchor="middle">edge should be sharp,</text>
+            <text x="100" y="164" font-size="13" fill="#666" text-anchor="middle">no chips or buildup</text>
+            <line x1="220" y1="20" x2="220" y2="200" stroke="#ddd" stroke-width="2"/>
+            <!-- good cut -->
+            <rect x="260" y="40" width="80" height="18" fill="#e9eef1" stroke="#333" stroke-width="2.5"/>
+            <path d="M340 40 V58" stroke="#333" stroke-width="3"/>
+            <text x="360" y="55" font-size="15" fill="#333">Clean, flat cut</text>
+            <text x="360" y="73" font-size="13" fill="#666">blade is fine</text>
+            <!-- bad cut -->
+            <path d="M260 120 H330 L336 116 L340 124 L344 118 L346 132 L338 140 L332 136 H260 Z" fill="#e9eef1" stroke="#333" stroke-width="2.5"/>
+            <text x="360" y="122" font-size="15" fill="#333">Squashed</text>
+            <text x="360" y="140" font-size="15" fill="#333">or ragged</text>
+            <text x="360" y="158" font-size="13" fill="#666">replace the blade</text>
+          </svg>
+          <figcaption>A dull cutter leaves a flattened end that jams on the next load.</figcaption>
+        </figure>
+        <ol class="do">
+          <li>With a flashlight, look at each PrintTool's cutter blade for chips, nicks or melted filament stuck to it.</li>
+          <li>Check the end of the filament left from the last cut. It should be clean and flat.</li>
+          <li>If the cut is squashed or ragged, replace the cutter blade.</li>
+        </ol>
+        <div class="note"><p>Printing a lot of carbon or glass fiber filament? Check every one or two spools, since fibers dull the blade fast.</p></div>
+        <label class="done"><input type="checkbox"><span>Cutters checked</span></label>
+        <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/periodic-maintenance">Bambu's H3C regular maintenance guide</a></p>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><h3>Wipe the camera lenses</h3><span class="time">~5 min</span></div>
+        <figure>
+          <svg viewBox="0 0 480 200" role="img" aria-label="Three cameras: live view, toolhead and BirdsEye. Gently wipe each lens with a cleaning wipe.">
+            <defs>
+              <g id="cam">
+                <rect x="-40" y="-28" width="80" height="56" rx="10" fill="#fff" stroke="#333" stroke-width="3"/>
+                <circle r="18" fill="#2f4f62" stroke="#333" stroke-width="3"/>
+                <circle r="8" fill="#3f6f8c"/>
+                <circle cx="-5" cy="-5" r="3" fill="#fff"/>
+              </g>
+            </defs>
+            <use href="#cam" x="90" y="80"/>
+            <use href="#cam" x="240" y="80"/>
+            <use href="#cam" x="390" y="80"/>
+            <!-- smudge on first -->
+            <ellipse cx="98" cy="86" rx="10" ry="6" fill="#c8691c" opacity="0.5"/>
+            <!-- wipe on first -->
+            <path d="M120 50 q20 -20 40 0" stroke="#c8691c" stroke-width="3" fill="none" stroke-dasharray="5 4"/>
+            <text x="90" y="140" font-size="15" fill="#333" text-anchor="middle">Live view</text>
+            <text x="240" y="140" font-size="15" fill="#333" text-anchor="middle">Toolhead</text>
+            <text x="390" y="140" font-size="15" fill="#333" text-anchor="middle">BirdsEye</text>
+            <text x="240" y="180" font-size="13" fill="#666" text-anchor="middle">one gentle wipe each, no pressing or scrubbing</text>
+          </svg>
+          <figcaption>Smudges can trigger false spaghetti or first-layer warnings.</figcaption>
+        </figure>
+        <ol class="do">
+          <li>Find the three cameras: the live view camera in the chamber, the toolhead camera, and the BirdsEye camera.</li>
+          <li>Gently wipe each lens with a lens or screen cleaning wipe.</li>
+          <li>Let them dry before switching the printer back on.</li>
+        </ol>
+        <label class="done"><input type="checkbox"><span>Lenses clean</span></label>
+        <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/periodic-maintenance">Bambu's H3C regular maintenance guide</a></p>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><h3>Clear the AMS inlets and check the PTFE tubes</h3><span class="time">~10 min</span></div>
+        <figure>
+          <svg viewBox="0 0 480 240" role="img" aria-label="Pick filament bits out of the AMS inlets with tweezers. A straight PTFE tube is fine; a bent or kinked one needs straightening or replacing.">
+            <!-- AMS front with inlets -->
+            <rect x="20" y="40" width="200" height="120" rx="10" fill="#fff" stroke="#333" stroke-width="3"/>
+            <g fill="#e9eef1" stroke="#333" stroke-width="2">
+              <circle cx="60" cy="100" r="14"/><circle cx="100" cy="100" r="14"/><circle cx="140" cy="100" r="14"/><circle cx="180" cy="100" r="14"/>
+            </g>
+            <g fill="#c8691c"><circle cx="97" cy="96" r="3"/><circle cx="104" cy="104" r="2.5"/></g>
+            <text x="120" y="190" font-size="15" fill="#333" text-anchor="middle">AMS inlets</text>
+            <text x="120" y="208" font-size="13" fill="#666" text-anchor="middle">pick out any filament bits</text>
+            <!-- tweezers -->
+            <path d="M100 96 L150 20 M106 98 L162 24" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+            <line x1="250" y1="20" x2="250" y2="230" stroke="#ddd" stroke-width="2"/>
+            <!-- straight tube -->
+            <path d="M280 60 H440" stroke="#ddd" stroke-width="14" stroke-linecap="round"/>
+            <path d="M280 60 H440" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+            <text x="280" y="92" font-size="15" fill="#333">Straight, smooth</text>
+            <text x="280" y="110" font-size="13" fill="#666">fine</text>
+            <!-- warped tube -->
+            <path d="M280 160 C320 160 330 130 360 150 S410 190 440 160" stroke="#ddd" stroke-width="14" fill="none" stroke-linecap="round"/>
+            <path d="M280 160 C320 160 330 130 360 150 S410 190 440 160" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <circle cx="360" cy="150" r="22" fill="none" stroke="#c8691c" stroke-width="2.5" stroke-dasharray="5 4"/>
+            <text x="280" y="210" font-size="15" fill="#333">Warped or kinked</text>
+            <text x="280" y="228" font-size="13" fill="#666">straighten or replace</text>
+          </svg>
+          <figcaption>Chamber heat can soften the tubes. A kink adds drag and causes loading failures.</figcaption>
+        </figure>
+        <ol class="do">
+          <li>Shine a light into each AMS 3H inlet and pick out any filament bits with tweezers.</li>
+          <li>Run your fingers along each PTFE tube, looking for kinks, flat spots or bends from heat.</li>
+          <li>If a tube is warped, you can straighten it once the printer is back on: lay it in Bambu's printed straightening jig on the bed at 65 °C for 30 minutes.</li>
+          <li>If it's still bent afterwards, or is cracked or worn inside, replace it.</li>
+        </ol>
+        <label class="done"><input type="checkbox"><span>Inlets clear, tubes straight</span></label>
+        <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/ams_3h">Bambu's AMS 3H maintenance guide</a></p>
+      </li>
+    </ol>
+
+    <div class="note">
+      <p><strong>All done.</strong> Plug the printer back in and run a small test print. If it's also a quarterly month, see the <a href="/3d/#full-schedule">full schedule</a> for the deeper jobs.</p>
+    </div>
+
+    <nav class="pager">
+      <a href="/3d/weekly/">‹ Weekly walkthrough</a>
+      <a href="/3d/">All maintenance ›</a>
+    </nav>
+
+    <footer>
+      <p>Condensed from Bambu Lab's official <a href="https://wiki.bambulab.com/en/h3c">H3C wiki</a>. Not affiliated with Bambu Lab. Illustrations are simplified diagrams, not to scale.</p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly H3C maintenance — Jordan LaPointe</title>
+  <meta name="description" content="Illustrated 30-minute weekly maintenance walkthrough for the Bambu Lab H3C: hotends, extruder wheels and AMS desiccant.">
+  <link rel="stylesheet" href="/3d/style.css">
+</head>
+<body>
+  <main class="page">
+    <p class="crumbs"><a href="/">Jordan LaPointe</a> › <a href="/3d/">3D printing</a> › Weekly</p>
+
+    <h1>Weekly maintenance</h1>
+    <p class="lede">Three quick jobs that keep tool swaps and filament feeding reliable.</p>
+    <ul class="meta">
+      <li>About 30 minutes</li>
+      <li>Every week, or ~28 print hours</li>
+      <li>3 steps</li>
+    </ul>
+
+    <h2>You'll need</h2>
+    <ul class="tools">
+      <li>Heat-resistant gloves</li>
+      <li>Nozzle cleaning sponge (in the toolbox)</li>
+      <li>Small dry brush, like a clean toothbrush</li>
+      <li>Flashlight (handy, not required)</li>
+      <li>Fresh or dried desiccant, if yours is spent</li>
+    </ul>
+
+    <div class="note warn">
+      <p><strong>Order matters.</strong> Step 1 needs the printer on and the hotends hot. After that, switch it off and let it cool before steps 2 and 3.</p>
+    </div>
+
+    <ol class="steps">
+      <li class="step">
+        <div class="step-head"><h3>Wipe each hotend while it's hot</h3><span class="time">~10 min</span></div>
+        <figure>
+          <svg viewBox="0 0 480 260" role="img" aria-label="A gloved hand wipes the hot nozzle tip with a cleaning sponge, side to side">
+            <!-- heater block -->
+            <rect x="180" y="20" width="120" height="70" rx="6" fill="#bfc6cc" stroke="#333" stroke-width="3"/>
+            <rect x="196" y="36" width="88" height="10" rx="3" fill="#9aa3aa"/>
+            <!-- nozzle -->
+            <path d="M212 90 H268 L254 130 H226 Z" fill="#d4a24c" stroke="#333" stroke-width="3"/>
+            <rect x="232" y="130" width="16" height="12" fill="#d4a24c" stroke="#333" stroke-width="3"/>
+            <!-- residue -->
+            <path d="M222 118 q6 6 12 0 q4 8 12 2" stroke="#7a4a1e" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <circle cx="252" cy="138" r="5" fill="#7a4a1e"/>
+            <!-- heat waves -->
+            <path d="M150 70 q8 -10 0 -20 q-8 -10 0 -20 M330 70 q8 -10 0 -20 q-8 -10 0 -20" stroke="#c8691c" stroke-width="3" fill="none"/>
+            <!-- sponge -->
+            <rect x="196" y="160" width="88" height="40" rx="8" fill="#f2c94c" stroke="#333" stroke-width="3"/>
+            <circle cx="214" cy="176" r="3" fill="#c9a43a"/><circle cx="232" cy="186" r="3" fill="#c9a43a"/><circle cx="252" cy="172" r="3" fill="#c9a43a"/><circle cx="268" cy="188" r="3" fill="#c9a43a"/>
+            <!-- glove -->
+            <path d="M284 172 h60 a14 14 0 0 1 0 28 h-60 Z" fill="#3f6f8c" stroke="#333" stroke-width="3"/>
+            <path d="M344 178 h40 M344 186 h44 M344 194 h38" stroke="#333" stroke-width="3" stroke-linecap="round"/>
+            <!-- motion arrows -->
+            <path d="M150 230 H330" stroke="#c8691c" stroke-width="4" marker-start="url(#wa1)" marker-end="url(#wa2)"/>
+            <defs>
+              <marker id="wa2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c8691c"/></marker>
+              <marker id="wa1" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M10 0 L0 5 L10 10 Z" fill="#c8691c"/></marker>
+            </defs>
+            <!-- labels -->
+            <path d="M300 104 L370 104" stroke="#555" stroke-width="1.5"/>
+            <text x="374" y="99" font-size="15" fill="#333">hot nozzle</text>
+            <text x="374" y="117" font-size="13" fill="#666">baked-on residue</text>
+            <path d="M196 180 L120 180" stroke="#555" stroke-width="1.5"/>
+            <text x="40" y="176" font-size="15" fill="#333">cleaning</text>
+            <text x="40" y="194" font-size="15" fill="#333">sponge</text>
+            <text x="240" y="254" font-size="14" fill="#666" text-anchor="middle">wipe side to side</text>
+          </svg>
+          <figcaption>Soft residue comes off easily when hot. Never touch the nozzle bare-handed.</figcaption>
+        </figure>
+        <ol class="do">
+          <li>Put on heat-resistant gloves.</li>
+          <li>From the printer's screen, pick up the first PrintTool and heat it to the printing temperature of the filament it last used.</li>
+          <li>Hold the sponge under the nozzle and wipe side to side until the tip and the sides of the hotend look clean and shiny.</li>
+          <li>Repeat for every PrintTool. Leftover blobs here are a common cause of failed tool swaps.</li>
+        </ol>
+        <label class="done"><input type="checkbox"><span>All hotends wiped clean</span></label>
+        <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/periodic-maintenance">Bambu's H3C regular maintenance guide</a></p>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><h3>Brush each extruder wheel</h3><span class="time">~15 min</span></div>
+        <div class="note"><p>Cool down the hotends, then switch off and unplug the printer.</p></div>
+        <figure>
+          <svg viewBox="0 0 480 260" role="img" aria-label="A dry brush sweeps filament dust out of the teeth of the extruder wheel">
+            <!-- filament -->
+            <rect x="214" y="0" width="12" height="260" fill="#e9eef1" stroke="#333" stroke-width="2"/>
+            <!-- idler -->
+            <circle cx="262" cy="130" r="32" fill="#fff" stroke="#333" stroke-width="3"/>
+            <circle cx="262" cy="130" r="8" fill="#bfc6cc" stroke="#333" stroke-width="2"/>
+            <!-- extruder wheel with teeth -->
+            <circle cx="164" cy="130" r="50" fill="#bfc6cc" stroke="#333" stroke-width="3"/>
+            <circle cx="164" cy="130" r="56" fill="none" stroke="#333" stroke-width="10" stroke-dasharray="5 5"/>
+            <circle cx="164" cy="130" r="14" fill="#9aa3aa" stroke="#333" stroke-width="2"/>
+            <!-- dust in teeth -->
+            <g fill="#c8691c">
+              <circle cx="116" cy="102" r="3"/><circle cx="110" cy="122" r="3"/><circle cx="112" cy="146" r="3"/>
+              <circle cx="128" cy="172" r="3"/><circle cx="146" cy="78" r="3"/><circle cx="122" cy="88" r="2.5"/>
+              <circle cx="96" cy="160" r="2"/><circle cx="90" cy="134" r="2"/><circle cx="84" cy="110" r="2"/>
+            </g>
+            <!-- brush -->
+            <g transform="translate(112 58) rotate(-35)">
+              <rect x="-90" y="-8" width="90" height="16" rx="6" fill="#8a6d4b" stroke="#333" stroke-width="2"/>
+              <rect x="0" y="-12" width="14" height="24" fill="#555"/>
+              <path d="M14 -10 h22 M14 -5 h24 M14 0 h24 M14 5 h24 M14 10 h22" stroke="#3f6f8c" stroke-width="3"/>
+            </g>
+            <!-- motion -->
+            <path d="M70 200 q-30 -60 0 -130" stroke="#c8691c" stroke-width="3" fill="none" stroke-dasharray="6 6"/>
+            <!-- labels -->
+            <path d="M192 178 L320 220" stroke="#555" stroke-width="1.5"/>
+            <text x="324" y="226" font-size="15" fill="#333">extruder wheel</text>
+            <text x="324" y="244" font-size="13" fill="#666">clean the teeth</text>
+            <path d="M226 30 L320 30" stroke="#555" stroke-width="1.5"/>
+            <text x="324" y="35" font-size="15" fill="#333">filament path</text>
+            <path d="M84 110 L40 200" stroke="#555" stroke-width="1.5"/>
+            <text x="8" y="222" font-size="15" fill="#333">filament dust</text>
+          </svg>
+          <figcaption>Dust packed into the teeth makes the wheel slip, which shows up as under-extrusion or "air printing".</figcaption>
+        </figure>
+        <ol class="do">
+          <li>Look at the first PrintTool's extruder wheel, with a flashlight if it helps.</li>
+          <li>Sweep a clean, dry brush across the teeth, turning the wheel a little at a time so you reach all the way around.</li>
+          <li>Blow or brush away any dust that falls into the filament path.</li>
+          <li>Repeat for every PrintTool. No oil or solvent here: it should stay dry.</li>
+        </ol>
+        <label class="done"><input type="checkbox"><span>All extruder wheels brushed</span></label>
+        <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/troubleshooting/extruder-cleaning-guide">Bambu's H3C extruder wheel cleaning guide</a></p>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><h3>Check the AMS 3H desiccant</h3><span class="time">~5 min</span></div>
+        <figure>
+          <svg viewBox="0 0 480 260" role="img" aria-label="Open the AMS desiccant compartment; a fresh pack is loose and dry, a spent pack is clumped and needs drying or replacing">
+            <!-- AMS box -->
+            <rect x="30" y="90" width="190" height="130" rx="10" fill="#fff" stroke="#333" stroke-width="3"/>
+            <path d="M30 90 L60 30 H250 L220 90" fill="#e9eef1" stroke="#333" stroke-width="3" stroke-linejoin="round"/>
+            <text x="140" y="66" font-size="13" fill="#666" text-anchor="middle">drying lid</text>
+            <!-- compartment -->
+            <rect x="60" y="150" width="130" height="50" rx="6" fill="#f4f7f9" stroke="#333" stroke-width="2" stroke-dasharray="6 4"/>
+            <rect x="80" y="158" width="90" height="34" rx="8" fill="#fff" stroke="#3f6f8c" stroke-width="2.5"/>
+            <text x="125" y="180" font-size="12" fill="#3f6f8c" text-anchor="middle">desiccant</text>
+            <text x="125" y="138" font-size="13" fill="#666" text-anchor="middle">compartment</text>
+            <!-- arrow -->
+            <path d="M230 160 H272" stroke="#333" stroke-width="3" marker-end="url(#da)"/>
+            <defs><marker id="da" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#333"/></marker></defs>
+            <!-- OK pack -->
+            <rect x="290" y="70" width="70" height="56" rx="10" fill="#fff" stroke="#333" stroke-width="2.5"/>
+            <g fill="#3f6f8c"><circle cx="306" cy="88" r="5"/><circle cx="322" cy="96" r="5"/><circle cx="340" cy="86" r="5"/><circle cx="312" cy="108" r="5"/><circle cx="332" cy="112" r="5"/><circle cx="348" cy="104" r="5"/></g>
+            <text x="372" y="92" font-size="15" fill="#333">Good</text>
+            <text x="372" y="110" font-size="13" fill="#666">loose, dry</text>
+            <!-- spent pack -->
+            <rect x="290" y="160" width="70" height="56" rx="10" fill="#fff" stroke="#333" stroke-width="2.5"/>
+            <path d="M302 200 q10 -26 26 -10 q14 -18 22 6 q-14 14 -48 4 Z" fill="#c8691c" opacity="0.85"/>
+            <text x="372" y="182" font-size="15" fill="#333">Spent</text>
+            <text x="372" y="200" font-size="13" fill="#666">clumped or past</text>
+            <text x="372" y="216" font-size="13" fill="#666">its color change</text>
+          </svg>
+          <figcaption>Wet filament strings, pops and prints weak. Dry desiccant keeps it out of trouble.</figcaption>
+        </figure>
+        <ol class="do">
+          <li>Open the desiccant compartment and the drying lid on the AMS 3H.</li>
+          <li>Look at each desiccant pack. If it has clumped or its indicator has changed color, it's spent.</li>
+          <li>Dry spent packs following the instructions printed on them, or swap in fresh ones.</li>
+          <li>Close everything firmly so the seal stays airtight.</li>
+        </ol>
+        <label class="done"><input type="checkbox"><span>Desiccant checked</span></label>
+        <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/ams_3h">Bambu's AMS 3H maintenance guide</a></p>
+      </li>
+    </ol>
+
+    <div class="note">
+      <p><strong>All done.</strong> Plug the printer back in. If it's the first weekend of the month, carry on with the <a href="/3d/monthly/">monthly walkthrough</a>.</p>
+    </div>
+
+    <nav class="pager">
+      <a href="/3d/">‹ All maintenance</a>
+      <a href="/3d/monthly/">Monthly walkthrough ›</a>
+    </nav>
+
+    <footer>
+      <p>Condensed from Bambu Lab's official <a href="https://wiki.bambulab.com/en/h3c">H3C wiki</a>. Not affiliated with Bambu Lab. Illustrations are simplified diagrams, not to scale.</p>
+    </footer>
+  </main>
+</body>
+</html>
