@@ -144,6 +144,59 @@ footer { color: var(--muted); font-size: 0.8rem; margin-top: 3rem; }
 /* svg text */
 svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
 
+/* walkthrough illustrations: themed with variables, so they follow light and dark */
+:root {
+  --i-ink: #2b3940;
+  --i-sub: #5f6d75;
+  --i-line: #d3dbe0;
+  --i-surface: #fff;
+  --i-soft: #e6ecf0;
+  --i-metal: #c5cdd3;
+  --i-metal-dk: #98a4ac;
+  --i-brass: #dcab52;
+  --i-blue: #3f6f8c;
+  --i-blue-soft: #cfe0ea;
+  --i-warm: #c8691c;
+  --i-residue: #6e4220;
+  --i-sponge: #f2c94c;
+  --i-sponge-dk: #c9a43a;
+  --i-lens: #22323c;
+  --i-good: #2e7d4f;
+  --i-bad: #b3261e;
+}
+.ill { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.ill .o { stroke: var(--i-ink); stroke-width: 2.5; }
+.ill .o2 { stroke: var(--i-ink); stroke-width: 1.75; }
+.ill .ink { fill: var(--i-ink); }
+.ill .surface { fill: var(--i-surface); }
+.ill .soft { fill: var(--i-soft); }
+.ill .metal { fill: var(--i-metal); }
+.ill .metal-dk { fill: var(--i-metal-dk); }
+.ill .brass { fill: var(--i-brass); }
+.ill .blue { fill: var(--i-blue); }
+.ill .blue-soft { fill: var(--i-blue-soft); }
+.ill .warm { fill: var(--i-warm); }
+.ill .residue { fill: var(--i-residue); }
+.ill .sponge { fill: var(--i-sponge); }
+.ill .sponge-dk { fill: var(--i-sponge-dk); }
+.ill .lens { fill: var(--i-lens); }
+.ill .good { fill: var(--i-good); }
+.ill .bad { fill: var(--i-bad); }
+.ill .on { fill: #fff; }
+.ill .l-ink { stroke: var(--i-ink); }
+.ill .l-sub { stroke: var(--i-sub); }
+.ill .l-line { stroke: var(--i-line); }
+.ill .l-surface { stroke: var(--i-surface); }
+.ill .l-metal-dk { stroke: var(--i-metal-dk); }
+.ill .l-blue { stroke: var(--i-blue); }
+.ill .l-warm { stroke: var(--i-warm); }
+.ill .l-residue { stroke: var(--i-residue); }
+.ill .l-on { stroke: #fff; }
+.ill text { fill: var(--i-ink); font-size: 15px; stroke: none; }
+.ill .t-b { font-weight: 600; }
+.ill .t-s { fill: var(--i-sub); font-size: 13px; }
+.ill .t-on { fill: #fff; font-size: 14px; font-weight: 700; }
+
 /* dark mode: follows the device setting */
 @media (prefers-color-scheme: dark) {
   :root {
@@ -155,6 +208,23 @@ svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica
     --hover: #fff;
     --tint: #1b252b;
     --warn-bg: #2f2516;
+    --i-ink: #dbe3e8;
+    --i-sub: #9aa7b0;
+    --i-line: #34424b;
+    --i-surface: #2a3944;
+    --i-soft: #1f2b33;
+    --i-metal: #66767f;
+    --i-metal-dk: #46545d;
+    --i-brass: #cf9f48;
+    --i-blue: #5f96b8;
+    --i-blue-soft: #2f4c5e;
+    --i-warm: #e58d3f;
+    --i-residue: #9a5f2e;
+    --i-sponge: #dfb53d;
+    --i-sponge-dk: #a88524;
+    --i-lens: #0e161b;
+    --i-good: #3f9c68;
+    --i-bad: #d9534a;
   }
   .card:hover { box-shadow: 0 2px 14px rgba(127, 176, 207, 0.18); }
   /* recolor the diagrams' hard-coded light palette */

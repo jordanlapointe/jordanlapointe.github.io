@@ -6,7 +6,7 @@
   <title>Weekly H3C maintenance — Jordan LaPointe</title>
   <meta name="description" content="Illustrated 30-minute weekly maintenance walkthrough for the Bambu Lab H3C: hotends, extruder wheels and AMS desiccant.">
   <meta name="color-scheme" content="light dark">
-  <link rel="stylesheet" href="/3d/style.css?v=b9a8bc0d">
+  <link rel="stylesheet" href="/3d/style.css?v=94a07608">
 </head>
 <body>
   <main class="page">
@@ -37,38 +37,41 @@
       <li class="step">
         <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Wipe each hotend while it's hot</h3><span class="time">~10 min</span></div>
         <figure>
-          <svg viewBox="0 0 480 260" role="img" aria-label="A gloved hand wipes the hot nozzle tip with a cleaning sponge, side to side">
-            <!-- heater block -->
-            <rect x="180" y="20" width="120" height="70" rx="6" fill="#bfc6cc" stroke="#333" stroke-width="3"/>
-            <rect x="196" y="36" width="88" height="10" rx="3" fill="#9aa3aa"/>
-            <!-- nozzle -->
-            <path d="M212 90 H268 L254 130 H226 Z" fill="#d4a24c" stroke="#333" stroke-width="3"/>
-            <rect x="232" y="130" width="16" height="12" fill="#d4a24c" stroke="#333" stroke-width="3"/>
-            <!-- residue -->
-            <path d="M222 118 q6 6 12 0 q4 8 12 2" stroke="#7a4a1e" stroke-width="5" fill="none" stroke-linecap="round"/>
-            <circle cx="252" cy="138" r="5" fill="#7a4a1e"/>
-            <!-- heat waves -->
-            <path d="M150 70 q8 -10 0 -20 q-8 -10 0 -20 M330 70 q8 -10 0 -20 q-8 -10 0 -20" stroke="#c8691c" stroke-width="3" fill="none"/>
-            <!-- sponge -->
-            <rect x="196" y="160" width="88" height="40" rx="8" fill="#f2c94c" stroke="#333" stroke-width="3"/>
-            <circle cx="214" cy="176" r="3" fill="#c9a43a"/><circle cx="232" cy="186" r="3" fill="#c9a43a"/><circle cx="252" cy="172" r="3" fill="#c9a43a"/><circle cx="268" cy="188" r="3" fill="#c9a43a"/>
-            <!-- glove -->
-            <path d="M284 172 h60 a14 14 0 0 1 0 28 h-60 Z" fill="#3f6f8c" stroke="#333" stroke-width="3"/>
-            <path d="M344 178 h40 M344 186 h44 M344 194 h38" stroke="#333" stroke-width="3" stroke-linecap="round"/>
-            <!-- motion arrows -->
-            <path d="M150 230 H330" stroke="#c8691c" stroke-width="4" marker-start="url(#wa1)" marker-end="url(#wa2)"/>
-            <defs>
-              <marker id="wa2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c8691c"/></marker>
-              <marker id="wa1" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M10 0 L0 5 L10 10 Z" fill="#c8691c"/></marker>
-            </defs>
-            <!-- labels -->
-            <path d="M300 104 L370 104" stroke="#555" stroke-width="1.5"/>
-            <text x="374" y="99" font-size="15" fill="#333">hot nozzle</text>
-            <text x="374" y="117" font-size="13" fill="#666">baked-on residue</text>
-            <path d="M196 180 L120 180" stroke="#555" stroke-width="1.5"/>
-            <text x="40" y="176" font-size="15" fill="#333">cleaning</text>
-            <text x="40" y="194" font-size="15" fill="#333">sponge</text>
-            <text x="240" y="254" font-size="14" fill="#666" text-anchor="middle">wipe side to side</text>
+          <svg class="ill" viewBox="0 0 480 252" role="img" aria-label="A gloved hand wipes the hot nozzle tip with a cleaning sponge, side to side">
+            <circle class="warm" cx="240" cy="146" r="22" opacity="0.18"/>
+            <circle class="warm" cx="240" cy="146" r="13" opacity="0.22"/>
+            <g transform="translate(0 0)">
+            <rect class="o surface" x="233" y="-6" width="14" height="22"/>
+            <rect class="o metal" x="200" y="14" width="80" height="56" rx="6"/>
+            <path class="l-metal-dk" stroke-width="3" d="M208 26 H272 M208 36 H272 M208 46 H272 M208 56 H272"/>
+            <rect class="o metal-dk" x="229" y="70" width="22" height="12"/>
+            <rect class="o metal-dk" x="206" y="82" width="68" height="36" rx="5"/>
+            <circle class="o2 metal" cx="222" cy="100" r="4.5"/>
+            <path class="l-ink" stroke-width="1.75" d="M250 94 H264 M250 106 H264"/>
+            <path class="o brass" d="M222 118 H258 L248 142 H232 Z"/>
+            <rect class="o brass" x="235" y="142" width="10" height="8"/>
+            </g>
+            <path class="l-residue" stroke-width="5" d="M228 126 q5 7 11 2 q4 7 10 2"/>
+            <circle class="residue" cx="246" cy="149" r="4.5"/>
+            <path class="l-warm" stroke-width="2.5" d="M184 104 q-8 -10 0 -20 q8 -10 0 -20 M168 96 q-6 -8 0 -16 q6 -8 0 -16"/>
+            <path class="l-warm" stroke-width="2.5" d="M296 104 q8 -10 0 -20 q-8 -10 0 -20 M312 96 q6 -8 0 -16 q-6 -8 0 -16"/>
+            <rect class="o sponge" x="182" y="153" width="100" height="36" rx="9"/>
+            <g class="sponge-dk"><circle cx="200" cy="166" r="3"/><circle cx="216" cy="178" r="3.5"/><circle cx="234" cy="167" r="2.5"/><circle cx="250" cy="179" r="3"/><circle cx="204" cy="181" r="2"/></g>
+            <rect class="o surface" x="372" y="156" width="70" height="30"/>
+            <rect class="o blue-soft" x="344" y="150" width="34" height="42" rx="5"/>
+            <path class="l-ink" stroke-width="1.75" d="M354 152 V190 M364 152 V190"/>
+            <rect class="o blue" x="258" y="146" width="92" height="50" rx="20"/>
+            <path class="l-ink" stroke-width="2" d="M260 163 H294 M259 171 H298 M260 179 H294"/>
+            <path class="l-warm" stroke-width="3.5" d="M158.0 216.0 L322.0 216.0"/><path class="warm" d="M330.0 216.0 L319.0 221.5 L319.0 210.5 Z"/><path class="warm" d="M150.0 216.0 L161.0 210.5 L161.0 221.5 Z"/>
+            <text class="t-s" x="240" y="242" text-anchor="middle">wipe side to side</text>
+            <path class="l-sub" stroke-width="1.5" d="M224 130 H152"/>
+            <text class="t-b" x="146" y="126" text-anchor="end">hot nozzle</text>
+            <text class="t-s" x="146" y="144" text-anchor="end">baked-on residue</text>
+            <path class="l-sub" stroke-width="1.5" d="M180 172 H152"/>
+            <text class="t-b" x="146" y="177" text-anchor="end">cleaning sponge</text>
+            <path class="l-sub" stroke-width="1.5" d="M322 146 L340 126"/>
+            <text class="t-b" x="346" y="116">heat-resistant</text>
+            <text class="t-b" x="346" y="134">glove</text>
           </svg>
           <figcaption>Soft residue comes off easily when hot. Never touch the nozzle bare-handed.</figcaption>
         </figure>
@@ -85,38 +88,36 @@
         <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Brush each extruder wheel</h3><span class="time">~15 min</span></div>
         <div class="note"><p>Cool down the hotends, then switch off and unplug the printer.</p></div>
         <figure>
-          <svg viewBox="0 0 480 260" role="img" aria-label="A dry brush sweeps filament dust out of the teeth of the extruder wheel">
-            <!-- filament -->
-            <rect x="214" y="0" width="12" height="260" fill="#e9eef1" stroke="#333" stroke-width="2"/>
-            <!-- idler -->
-            <circle cx="262" cy="130" r="32" fill="#fff" stroke="#333" stroke-width="3"/>
-            <circle cx="262" cy="130" r="8" fill="#bfc6cc" stroke="#333" stroke-width="2"/>
-            <!-- extruder wheel with teeth -->
-            <circle cx="164" cy="130" r="50" fill="#bfc6cc" stroke="#333" stroke-width="3"/>
-            <circle cx="164" cy="130" r="56" fill="none" stroke="#333" stroke-width="10" stroke-dasharray="5 5"/>
-            <circle cx="164" cy="130" r="14" fill="#9aa3aa" stroke="#333" stroke-width="2"/>
-            <!-- dust in teeth -->
-            <g fill="#c8691c">
-              <circle cx="116" cy="102" r="3"/><circle cx="110" cy="122" r="3"/><circle cx="112" cy="146" r="3"/>
-              <circle cx="128" cy="172" r="3"/><circle cx="146" cy="78" r="3"/><circle cx="122" cy="88" r="2.5"/>
-              <circle cx="96" cy="160" r="2"/><circle cx="90" cy="134" r="2"/><circle cx="84" cy="110" r="2"/>
+          <svg class="ill" viewBox="-30 0 520 260" role="img" aria-label="A dry brush sweeps filament dust out of the teeth of the extruder wheel while the wheel is turned a little at a time">
+            <rect class="o blue-soft" x="246" y="-6" width="12" height="272"/>
+            <circle class="o surface" cx="291" cy="135" r="32"/>
+            <circle class="o metal" cx="291" cy="135" r="11"/>
+            <circle class="ink" cx="291" cy="135" r="3"/>
+            <path class="o metal" d="M235.0 135.0 L243.9 138.4 L243.2 144.4 L233.7 145.6 L232.3 150.4 L239.5 156.6 L236.8 162.0 L227.5 159.9 L224.5 163.9 L229.1 172.2 L224.7 176.4 L216.7 171.2 L212.5 174.0 L214.0 183.4 L208.5 185.7 L202.7 178.2 L197.8 179.3 L196.0 188.7 L190.0 189.0 L187.2 179.9 L182.2 179.3 L177.3 187.5 L171.5 185.7 L172.0 176.2 L167.5 174.0 L160.1 180.0 L155.3 176.4 L159.0 167.6 L155.5 163.9 L146.5 167.0 L143.2 162.0 L149.7 155.0 L147.7 150.4 L138.2 150.2 L136.8 144.4 L145.3 140.0 L145.0 135.0 L136.1 131.6 L136.8 125.6 L146.3 124.4 L147.7 119.6 L140.5 113.4 L143.2 108.0 L152.5 110.1 L155.5 106.1 L150.9 97.8 L155.3 93.6 L163.3 98.8 L167.5 96.0 L166.0 86.6 L171.5 84.3 L177.3 91.8 L182.2 90.7 L184.0 81.3 L190.0 81.0 L192.8 90.1 L197.8 90.7 L202.7 82.5 L208.5 84.3 L208.0 93.8 L212.5 96.0 L219.9 90.0 L224.7 93.6 L221.0 102.4 L224.5 106.1 L233.5 103.0 L236.8 108.0 L230.3 115.0 L232.3 119.6 L241.8 119.8 L243.2 125.6 L234.7 130.0 Z"/>
+            <circle class="l-metal-dk" stroke-width="2" cx="190" cy="135" r="34"/>
+            <circle class="o metal-dk" cx="190" cy="135" r="17"/>
+            <path class="o surface" d="M183 129 H197 A9 9 0 1 1 183 129 Z"/>
+            <g class="warm"><circle cx="155.4" cy="167.5" r="3.2"/><circle cx="146.3" cy="153.7" r="3.2"/><circle cx="142.6" cy="137.7" r="3.2"/><circle cx="144.5" cy="121.3" r="3.2"/><circle cx="152.0" cy="106.5" r="3.2"/><circle cx="164.0" cy="95.3" r="3.2"/></g>
+            <g class="warm"><circle cx="226" cy="70" r="2.5"/><circle cx="236" cy="84" r="2"/><circle cx="230" cy="98" r="2.5"/><circle cx="222" cy="56" r="2"/></g>
+            <g transform="translate(208 83) rotate(20)">
+            <path class="l-blue" stroke-width="3" d="M-13 -13 V0 M-6 -13 V1 M1 -13 V1 M8 -13 V1 M15 -13 V0"/>
+            <rect class="o blue" x="-118" y="-28" width="110" height="11" rx="5.5"/>
+            <rect class="o surface" x="-20" y="-28" width="42" height="14" rx="5"/>
             </g>
-            <!-- brush -->
-            <g transform="translate(112 58) rotate(-35)">
-              <rect x="-90" y="-8" width="90" height="16" rx="6" fill="#8a6d4b" stroke="#333" stroke-width="2"/>
-              <rect x="0" y="-12" width="14" height="24" fill="#555"/>
-              <path d="M14 -10 h22 M14 -5 h24 M14 0 h24 M14 5 h24 M14 10 h22" stroke="#3f6f8c" stroke-width="3"/>
-            </g>
-            <!-- motion -->
-            <path d="M70 200 q-30 -60 0 -130" stroke="#c8691c" stroke-width="3" fill="none" stroke-dasharray="6 6"/>
-            <!-- labels -->
-            <path d="M192 178 L320 220" stroke="#555" stroke-width="1.5"/>
-            <text x="324" y="226" font-size="15" fill="#333">extruder wheel</text>
-            <text x="324" y="244" font-size="13" fill="#666">clean the teeth</text>
-            <path d="M226 30 L320 30" stroke="#555" stroke-width="1.5"/>
-            <text x="324" y="35" font-size="15" fill="#333">filament path</text>
-            <path d="M84 110 L40 200" stroke="#555" stroke-width="1.5"/>
-            <text x="8" y="222" font-size="15" fill="#333">filament dust</text>
+            <path class="l-warm" stroke-width="3" d="M126.1 158.3 A68 68 0 0 0 170 200"/>
+            <path class="warm" d="M180.0 202.2 L168.1 205.3 L170.4 194.5 Z"/>
+            <text class="t-s" x="112" y="206" text-anchor="end">turn the wheel</text>
+            <text class="t-s" x="112" y="224" text-anchor="end">a little at a time</text>
+            <text class="t-b" x="92" y="34" text-anchor="end">dry brush</text>
+            <path class="l-sub" stroke-width="1.5" d="M136 124 H104"/>
+            <text class="t-b" x="98" y="120" text-anchor="end">extruder wheel</text>
+            <text class="t-s" x="98" y="138" text-anchor="end">dust packs</text>
+            <text class="t-s" x="98" y="154" text-anchor="end">between the teeth</text>
+            <path class="l-sub" stroke-width="1.5" d="M260 28 H338"/>
+            <text class="t-b" x="344" y="33">filament path</text>
+            <path class="l-sub" stroke-width="1.5" d="M236 84 L300 66 H338"/>
+            <text class="t-b" x="344" y="71">loosened dust</text>
+            <text class="t-s" x="344" y="89">brush or blow it away</text>
           </svg>
           <figcaption>Dust packed into the teeth makes the wheel slip, which shows up as under-extrusion or "air printing".</figcaption>
         </figure>
@@ -132,30 +133,32 @@
       <li class="step">
         <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Check the AMS 3H desiccant</h3><span class="time">~5 min</span></div>
         <figure>
-          <svg viewBox="0 0 480 260" role="img" aria-label="Open the AMS desiccant compartment; a fresh pack is loose and dry, a spent pack is clumped and needs drying or replacing">
-            <!-- AMS box -->
-            <rect x="30" y="90" width="190" height="130" rx="10" fill="#fff" stroke="#333" stroke-width="3"/>
-            <path d="M30 90 L60 30 H250 L220 90" fill="#e9eef1" stroke="#333" stroke-width="3" stroke-linejoin="round"/>
-            <text x="140" y="66" font-size="13" fill="#666" text-anchor="middle">drying lid</text>
-            <!-- compartment -->
-            <rect x="60" y="150" width="130" height="50" rx="6" fill="#f4f7f9" stroke="#333" stroke-width="2" stroke-dasharray="6 4"/>
-            <rect x="80" y="158" width="90" height="34" rx="8" fill="#fff" stroke="#3f6f8c" stroke-width="2.5"/>
-            <text x="125" y="180" font-size="12" fill="#3f6f8c" text-anchor="middle">desiccant</text>
-            <text x="125" y="138" font-size="13" fill="#666" text-anchor="middle">compartment</text>
-            <!-- arrow -->
-            <path d="M230 160 H272" stroke="#333" stroke-width="3" marker-end="url(#da)"/>
-            <defs><marker id="da" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#333"/></marker></defs>
-            <!-- OK pack -->
-            <rect x="290" y="70" width="70" height="56" rx="10" fill="#fff" stroke="#333" stroke-width="2.5"/>
-            <g fill="#3f6f8c"><circle cx="306" cy="88" r="5"/><circle cx="322" cy="96" r="5"/><circle cx="340" cy="86" r="5"/><circle cx="312" cy="108" r="5"/><circle cx="332" cy="112" r="5"/><circle cx="348" cy="104" r="5"/></g>
-            <text x="372" y="92" font-size="15" fill="#333">Good</text>
-            <text x="372" y="110" font-size="13" fill="#666">loose, dry</text>
-            <!-- spent pack -->
-            <rect x="290" y="160" width="70" height="56" rx="10" fill="#fff" stroke="#333" stroke-width="2.5"/>
-            <path d="M302 200 q10 -26 26 -10 q14 -18 22 6 q-14 14 -48 4 Z" fill="#c8691c" opacity="0.85"/>
-            <text x="372" y="182" font-size="15" fill="#333">Spent</text>
-            <text x="372" y="200" font-size="13" fill="#666">clumped or past</text>
-            <text x="372" y="216" font-size="13" fill="#666">its color change</text>
+          <svg class="ill" viewBox="0 0 480 252" role="img" aria-label="Open the AMS desiccant compartment. A fresh pack is loose and dry; a spent pack is clumped or has changed color and needs drying or replacing.">
+            <rect class="o blue" x="44" y="50" width="32" height="64" rx="5"/>
+            <rect class="o warm" x="84" y="50" width="32" height="64" rx="5"/>
+            <rect class="o sponge" x="124" y="50" width="32" height="64" rx="5"/>
+            <rect class="o metal" x="164" y="50" width="32" height="64" rx="5"/>
+            <path class="o blue-soft" fill-opacity="0.45" d="M30 102 V66 q0 -30 30 -30 H180 q30 0 30 30 V102 Z"/>
+            <path class="l-surface" stroke-width="3" opacity="0.8" d="M44 78 q0 -28 24 -30"/>
+            <rect class="o surface" x="20" y="100" width="200" height="110" rx="12"/>
+            <path class="l-sub" stroke-width="1.5" d="M20 124 H220"/>
+            <g class="blue"><circle cx="60" cy="112" r="3"/><circle cx="100" cy="112" r="3"/><circle cx="140" cy="112" r="3"/><circle cx="180" cy="112" r="3"/></g>
+            <rect class="o soft" stroke-dasharray="6 5" x="66" y="140" width="108" height="54" rx="8"/>
+            <rect class="o2 surface" x="80" y="150" width="80" height="34" rx="8"/>
+            <g class="blue"><circle cx="96" cy="162" r="4"/><circle cx="110" cy="172" r="4"/><circle cx="124" cy="161" r="4"/><circle cx="138" cy="172" r="4"/><circle cx="149" cy="162" r="3.5"/></g>
+            <text class="t-b" x="120" y="234" text-anchor="middle">desiccant compartment</text>
+            <path class="l-warm" stroke-width="3" d="M232.0 150.0 L254.0 150.0"/><path class="warm" d="M262.0 150.0 L251.0 155.5 L251.0 144.5 Z"/>
+            <rect class="o surface" x="276" y="44" width="76" height="60" rx="8"/><path class="l-sub" stroke-width="1.5" stroke-dasharray="3 4" d="M284 53 H344 M284 95 H344"/>
+            <g class="blue"><circle cx="294" cy="66" r="5"/><circle cx="312" cy="62" r="5"/><circle cx="331" cy="67" r="5"/><circle cx="302" cy="82" r="5"/><circle cx="321" cy="84" r="5"/><circle cx="339" cy="82" r="4.5"/></g>
+            <g transform="translate(352 44)"><circle class="good" r="11"/><path class="l-on" stroke-width="2.5" d="M-5 0.5 l3.5 3.5 l6.5 -7.5"/></g>
+            <text class="t-b" x="372" y="70">Good</text>
+            <text class="t-s" x="372" y="88">loose and dry</text>
+            <rect class="o surface" x="276" y="150" width="76" height="60" rx="8"/><path class="l-sub" stroke-width="1.5" stroke-dasharray="3 4" d="M284 159 H344 M284 201 H344"/>
+            <path class="residue" d="M292 190 q-4 -22 14 -22 q8 -10 20 -2 q16 -2 14 14 q4 14 -14 14 h-22 q-10 0 -12 -4 Z"/>
+            <g transform="translate(352 150)"><circle class="bad" r="11"/><path class="l-on" stroke-width="2.5" d="M-4 -4 L4 4 M4 -4 L-4 4"/></g>
+            <text class="t-b" x="372" y="172">Spent</text>
+            <text class="t-s" x="372" y="190">clumped, or its</text>
+            <text class="t-s" x="372" y="206">color changed</text>
           </svg>
           <figcaption>Wet filament strings, pops and prints weak. Dry desiccant keeps it out of trouble.</figcaption>
         </figure>

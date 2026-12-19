@@ -6,7 +6,7 @@
   <title>Monthly H3C maintenance — Jordan LaPointe</title>
   <meta name="description" content="Illustrated one-hour monthly maintenance walkthrough for the Bambu Lab H3C: cold pull, X rail, cutter blades, cameras, AMS inlets and PTFE tubes.">
   <meta name="color-scheme" content="light dark">
-  <link rel="stylesheet" href="/3d/style.css?v=b9a8bc0d">
+  <link rel="stylesheet" href="/3d/style.css?v=94a07608">
 </head>
 <body>
   <main class="page">
@@ -39,30 +39,34 @@
       <li class="step">
         <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Cold pull your busiest PrintTools</h3><span class="time">~20 min</span></div>
         <figure>
-          <svg viewBox="0 0 480 260" role="img" aria-label="Filament is pulled slowly up out of the cooled nozzle. A clean pointed tip means success; a tip with dark residue means repeat.">
-            <!-- nozzle cross-section -->
-            <rect x="70" y="130" width="100" height="60" rx="6" fill="#bfc6cc" stroke="#333" stroke-width="3"/>
-            <path d="M96 190 H144 L130 230 H110 Z" fill="#d4a24c" stroke="#333" stroke-width="3"/>
-            <rect x="112" y="130" width="16" height="96" fill="#fff" stroke="#333" stroke-width="1.5"/>
-            <!-- filament being pulled -->
-            <rect x="112" y="20" width="16" height="140" fill="#e9eef1" stroke="#333" stroke-width="2"/>
-            <path d="M120 20 V0" stroke="#333" stroke-width="2"/>
-            <path d="M150 110 V40" stroke="#c8691c" stroke-width="4" marker-end="url(#ma1)"/>
-            <text x="160" y="78" font-size="15" fill="#333">pull slowly</text>
-            <text x="160" y="96" font-size="13" fill="#666">once cooled</text>
-            <defs>
-              <marker id="ma1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c8691c"/></marker>
-            </defs>
-            <!-- results -->
-            <line x1="270" y1="20" x2="270" y2="240" stroke="#ddd" stroke-width="2"/>
-            <path d="M310 40 V170 L322 210 L334 170 V40 Z" fill="#e9eef1" stroke="#333" stroke-width="2.5"/>
-            <text x="322" y="236" font-size="15" fill="#333" text-anchor="middle">Clean tip</text>
-            <text x="322" y="254" font-size="13" fill="#666" text-anchor="middle">done</text>
-            <path d="M400 40 V170 L412 210 L424 170 V40 Z" fill="#e9eef1" stroke="#333" stroke-width="2.5"/>
-            <path d="M402 160 L412 200 L422 160 Z" fill="#5a3a1a"/>
-            <circle cx="406" cy="150" r="3" fill="#5a3a1a"/><circle cx="419" cy="144" r="2.5" fill="#5a3a1a"/>
-            <text x="412" y="236" font-size="15" fill="#333" text-anchor="middle">Dark residue</text>
-            <text x="412" y="254" font-size="13" fill="#666" text-anchor="middle">repeat</text>
+          <svg class="ill" viewBox="0 0 480 260" role="img" aria-label="Filament is pulled slowly up out of the cooled nozzle. A clean pointed tip means success; a tip with dark residue means repeat.">
+            <g transform="translate(-120 84)">
+            <rect class="o metal" x="200" y="14" width="80" height="56" rx="6"/>
+            <path class="l-metal-dk" stroke-width="3" d="M208 26 H272 M208 36 H272 M208 46 H272 M208 56 H272"/>
+            <rect class="o metal-dk" x="229" y="70" width="22" height="12"/>
+            <rect class="o metal-dk" x="206" y="82" width="68" height="36" rx="5"/>
+            <path class="o brass" d="M222 118 H258 L248 142 H232 Z"/>
+            <rect class="o brass" x="235" y="142" width="10" height="8"/>
+            <path class="o2 surface" d="M233 14 V124 L238 146 H242 L247 124 V14 Z"/>
+            <g class="residue"><circle cx="237" cy="118" r="2.5"/><circle cx="243" cy="128" r="2.2"/><circle cx="239" cy="137" r="1.8"/></g>
+            </g>
+            <path class="o blue-soft" d="M113 -6 V150 L120 172 L127 150 V-6 Z"/>
+            <path class="residue" d="M114.500 152 L120 170 L125.500 152 q-5.500 4 -11 0 Z"/>
+            <path class="l-warm" stroke-width="3.5" d="M150.0 78.0 L150.0 30.0"/><path class="warm" d="M150.0 22.0 L155.5 33.0 L144.5 33.0 Z"/>
+            <text class="t-b" x="164" y="48">pull slowly</text>
+            <text class="t-s" x="164" y="66">after it cools</text>
+            <path class="l-sub" stroke-width="1.5" d="M132 200 L176 176"/>
+            <text class="t-s" x="182" y="172">old, burnt</text>
+            <text class="t-s" x="182" y="188">material</text>
+            <path class="l-line" stroke-width="2" d="M290 16 V244"/>
+            <path class="o blue-soft" d="M325 22 V150 q0 14 5 26 l8 24 l8 -24 q5 -12 5 -26 V22 Z"/><path class="l-surface" stroke-width="3" opacity="0.7" d="M332 40 V146"/>
+            <g transform="translate(366 190)"><circle class="good" r="11"/><path class="l-on" stroke-width="2.5" d="M-5 0.5 l3.5 3.5 l6.5 -7.5"/></g>
+            <text class="t-b" x="338" y="228" text-anchor="middle">Clean tip</text>
+            <text class="t-s" x="338" y="246" text-anchor="middle">done</text>
+            <path class="o blue-soft" d="M411 22 V150 q0 14 5 26 l8 24 l8 -24 q5 -12 5 -26 V22 Z"/><path class="residue" d="M412.5 156 q1 11 4.5 20 l7 21 l7 -21 q3.500 -9 4.500 -20 q-11.500 7 -23 0 Z"/><g class="residue"><circle cx="419" cy="142" r="3"/><circle cx="430" cy="134" r="2.5"/><circle cx="422" cy="124" r="2"/></g>
+            <g transform="translate(452 190)"><circle class="bad" r="11"/><path class="l-on" stroke-width="2.5" d="M-4 -4 L4 4 M4 -4 L-4 4"/></g>
+            <text class="t-b" x="424" y="228" text-anchor="middle">Dark residue</text>
+            <text class="t-s" x="424" y="246" text-anchor="middle">repeat</text>
           </svg>
           <figcaption>The cooled plug of filament drags old, burnt material out of the nozzle with it.</figcaption>
         </figure>
@@ -82,38 +86,48 @@
         <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Clean and oil the X rail</h3><span class="time">~15 min</span></div>
         <div class="note"><p>Let everything cool, then switch off and unplug the printer.</p></div>
         <figure>
-          <svg viewBox="0 0 480 260" role="img" aria-label="Wipe the X rail clean, add single drops of oil along it, then slide the toolhead end to end. No grease.">
-            <!-- step labels -->
-            <text x="20" y="28" font-size="14" fill="#3f6f8c" font-weight="600">1 Wipe</text>
-            <text x="180" y="28" font-size="14" fill="#3f6f8c" font-weight="600">2 One drop at a time</text>
-            <text x="20" y="168" font-size="14" fill="#3f6f8c" font-weight="600">3 Slide end to end</text>
-            <!-- rail top -->
-            <rect x="20" y="70" width="440" height="22" rx="4" fill="#bfc6cc" stroke="#333" stroke-width="3"/>
-            <path d="M24 81 H456" stroke="#9aa3aa" stroke-width="3"/>
-            <!-- cloth -->
-            <path d="M40 48 q20 -10 50 0 q10 14 0 22 h-50 q-10 -10 0 -22 Z" fill="#fff" stroke="#333" stroke-width="2"/>
-            <path d="M100 58 H150" stroke="#c8691c" stroke-width="3" stroke-dasharray="5 4"/>
-            <!-- drops -->
-            <g fill="#c8691c">
-              <path d="M200 46 q-7 11 0 14 q7 -3 0 -14 Z"/>
-              <path d="M270 46 q-7 11 0 14 q7 -3 0 -14 Z"/>
-              <path d="M340 46 q-7 11 0 14 q7 -3 0 -14 Z"/>
-              <path d="M410 46 q-7 11 0 14 q7 -3 0 -14 Z"/>
+          <svg class="ill" viewBox="0 0 480 200" role="img" aria-label="Wipe the X rail clean, add single drops of oil along it, then slide the toolhead end to end. No grease.">
+            <g transform="translate(0 0)">
+            <circle class="blue" cx="24" cy="24" r="12"/>
+            <text class="t-on" x="24" y="29" text-anchor="middle">1</text>
+            <text class="t-b" x="44" y="29">Wipe</text>
+            <rect class="o metal" x="10" y="128" width="140" height="22" rx="4"/>
+            <path class="l-metal-dk" stroke-width="3" d="M16 139 H144"/>
+            <g class="residue"><circle cx="112" cy="125" r="2.5"/><circle cx="124" cy="126" r="2"/><circle cx="136" cy="125" r="2.5"/><circle cx="118" cy="120" r="1.5"/></g>
+            <path class="o surface" d="M30 106 q12 -12 26 -4 q14 -10 28 0 q10 -6 14 4 l2 30 q-36 8 -72 0 Z"/>
+            <path class="l-sub" stroke-width="1.5" d="M48 112 q6 10 2 22 M72 108 q6 12 2 26"/>
+            <path class="l-warm" stroke-width="3" d="M38.0 80.0 L102.0 80.0"/><path class="warm" d="M110.0 80.0 L99.0 85.5 L99.0 74.5 Z"/><path class="warm" d="M30.0 80.0 L41.0 74.5 L41.0 85.5 Z"/>
+            <text class="t-s" x="80" y="184" text-anchor="middle">old oil and dust off</text>
             </g>
-            <!-- rail bottom with carriage -->
-            <rect x="20" y="200" width="440" height="22" rx="4" fill="#bfc6cc" stroke="#333" stroke-width="3"/>
-            <rect x="200" y="180" width="80" height="40" rx="6" fill="#fff" stroke="#333" stroke-width="3"/>
-            <text x="240" y="205" font-size="12" fill="#666" text-anchor="middle">toolhead</text>
-            <path d="M190 245 H60" stroke="#c8691c" stroke-width="3" marker-end="url(#ma2)"/><path d="M290 245 H420" stroke="#c8691c" stroke-width="3" marker-end="url(#ma2)"/>
-            <defs>
-              <marker id="ma2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c8691c"/></marker>
-            </defs>
-            <!-- no grease -->
-            <g transform="translate(400 150)">
-              <circle r="26" fill="#fff" stroke="#b3261e" stroke-width="3"/>
-              <text y="4" font-size="11" fill="#333" text-anchor="middle">grease</text>
-              <path d="M-18 -18 L18 18" stroke="#b3261e" stroke-width="3"/>
+            <g transform="translate(160 0)">
+            <circle class="blue" cx="24" cy="24" r="12"/>
+            <text class="t-on" x="24" y="29" text-anchor="middle">2</text>
+            <text class="t-b" x="44" y="29">Oil</text>
+            <rect class="o metal" x="10" y="128" width="140" height="22" rx="4"/>
+            <path class="l-metal-dk" stroke-width="3" d="M16 139 H144"/>
+            <g class="warm"><ellipse cx="34" cy="127" rx="6" ry="3"/><ellipse cx="126" cy="127" rx="6" ry="3"/></g>
+            <path class="warm" d="M80 96 q-7 11 0 15 q7 -4 0 -15 Z"/>
+            <g transform="translate(98 58) rotate(38)">
+            <path class="o surface" d="M-6 8 h12 l-3 16 h-6 Z"/>
+            <rect class="o blue-soft" x="-15" y="-36" width="30" height="44" rx="6"/>
+            <rect class="o blue" x="-15" y="-22" width="30" height="16"/>
             </g>
+            <text class="t-s" x="80" y="184" text-anchor="middle">single drops, spaced out</text>
+            </g>
+            <g transform="translate(320 0)">
+            <circle class="blue" cx="24" cy="24" r="12"/>
+            <text class="t-on" x="24" y="29" text-anchor="middle">3</text>
+            <text class="t-b" x="44" y="29">Slide</text>
+            <rect class="o metal" x="10" y="128" width="140" height="22" rx="4"/>
+            <path class="l-metal-dk" stroke-width="3" d="M16 139 H144"/>
+            <rect class="o surface" x="50" y="84" width="60" height="56" rx="7"/>
+            <rect class="o2 soft" x="60" y="94" width="40" height="18" rx="4"/>
+            <path class="o brass" d="M72 140 H88 L84 152 H76 Z"/>
+            <path class="l-warm" stroke-width="3" d="M42.0 112.0 L20.0 112.0"/><path class="warm" d="M12.0 112.0 L23.0 106.5 L23.0 117.5 Z"/>
+            <path class="l-warm" stroke-width="3" d="M118.0 112.0 L140.0 112.0"/><path class="warm" d="M148.0 112.0 L137.0 117.5 L137.0 106.5 Z"/>
+            <text class="t-s" x="80" y="184" text-anchor="middle">end to end, a few times</text>
+            </g>
+            <path class="l-line" stroke-width="2" d="M160 16 V188 M320 16 V188"/>
           </svg>
           <figcaption>Oil only on the X and Y axes. Grease attracts dust and gums up the rails.</figcaption>
         </figure>
@@ -130,24 +144,27 @@
       <li class="step">
         <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Check the filament cutter blades</h3><span class="time">~10 min</span></div>
         <figure>
-          <svg viewBox="0 0 480 220" role="img" aria-label="Compare filament ends: a clean flat cut means the blade is fine; a squashed or ragged end means replace the blade">
-            <!-- blade -->
-            <path d="M40 60 H150 L170 100 H40 Z" fill="#e9eef1" stroke="#333" stroke-width="3"/>
-            <path d="M150 60 L170 100" stroke="#3f6f8c" stroke-width="5"/>
-            <text x="100" y="130" font-size="15" fill="#333" text-anchor="middle">cutter blade</text>
-            <text x="100" y="148" font-size="13" fill="#666" text-anchor="middle">edge should be sharp,</text>
-            <text x="100" y="164" font-size="13" fill="#666" text-anchor="middle">no chips or buildup</text>
-            <line x1="220" y1="20" x2="220" y2="200" stroke="#ddd" stroke-width="2"/>
-            <!-- good cut -->
-            <rect x="260" y="40" width="80" height="18" fill="#e9eef1" stroke="#333" stroke-width="2.5"/>
-            <path d="M340 40 V58" stroke="#333" stroke-width="3"/>
-            <text x="360" y="55" font-size="15" fill="#333">Clean, flat cut</text>
-            <text x="360" y="73" font-size="13" fill="#666">blade is fine</text>
-            <!-- bad cut -->
-            <path d="M260 120 H330 L336 116 L340 124 L344 118 L346 132 L338 140 L332 136 H260 Z" fill="#e9eef1" stroke="#333" stroke-width="2.5"/>
-            <text x="360" y="122" font-size="15" fill="#333">Squashed</text>
-            <text x="360" y="140" font-size="15" fill="#333">or ragged</text>
-            <text x="360" y="158" font-size="13" fill="#666">replace the blade</text>
+          <svg class="ill" viewBox="0 0 480 220" role="img" aria-label="Compare filament ends: a clean flat cut means the blade is fine; a squashed or ragged end means replace the blade">
+            <rect class="o blue-soft" x="34" y="-6" width="16" height="232"/>
+            <rect class="o metal" x="128" y="92" width="64" height="40" rx="6"/>
+            <circle class="o2 metal-dk" cx="170" cy="112" r="6"/>
+            <path class="o surface" d="M56 124 L84 100 H150 V124 Z"/>
+            <path class="l-blue" stroke-width="4" d="M58 122 L84 101"/>
+            <path class="l-warm" stroke-width="3" d="M214.0 112.0 L204.0 112.0"/><path class="warm" d="M196.0 112.0 L207.0 106.5 L207.0 117.5 Z"/>
+            <text class="t-b" x="62" y="62">cutter blade</text>
+            <path class="l-sub" stroke-width="1.5" d="M74 106 L86 70"/>
+            <text class="t-s" x="62" y="160">sharp edge, no chips</text>
+            <text class="t-s" x="62" y="178">or melted buildup</text>
+            <path class="l-line" stroke-width="2" d="M232 16 V204"/>
+            <path class="o blue-soft" d="M246 44 H326 V64 H246"/>
+            <g transform="translate(346 54)"><circle class="good" r="11"/><path class="l-on" stroke-width="2.5" d="M-5 0.5 l3.5 3.5 l6.5 -7.5"/></g>
+            <text class="t-b" x="366" y="52">Clean, flat cut</text>
+            <text class="t-s" x="366" y="70">blade is fine</text>
+            <path class="o blue-soft" d="M246 138 H308 q6 -10 14 -8 l6 6 l-4 8 l8 4 l-6 8 l4 8 q-10 6 -22 -6 H246"/>
+            <g transform="translate(346 148)"><circle class="bad" r="11"/><path class="l-on" stroke-width="2.5" d="M-4 -4 L4 4 M4 -4 L-4 4"/></g>
+            <text class="t-b" x="366" y="138">Squashed</text>
+            <text class="t-b" x="366" y="156">or ragged</text>
+            <text class="t-s" x="366" y="174">replace the blade</text>
           </svg>
           <figcaption>A dull cutter leaves a flattened end that jams on the next load.</figcaption>
         </figure>
@@ -163,26 +180,44 @@
       <li class="step">
         <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Wipe the camera lenses</h3><span class="time">~5 min</span></div>
         <figure>
-          <svg viewBox="0 0 480 200" role="img" aria-label="Three cameras: live view, toolhead and BirdsEye. Gently wipe each lens with a cleaning wipe.">
-            <defs>
-              <g id="cam">
-                <rect x="-40" y="-28" width="80" height="56" rx="10" fill="#fff" stroke="#333" stroke-width="3"/>
-                <circle r="18" fill="#2f4f62" stroke="#333" stroke-width="3"/>
-                <circle r="8" fill="#3f6f8c"/>
-                <circle cx="-5" cy="-5" r="3" fill="#fff"/>
-              </g>
-            </defs>
-            <use href="#cam" x="90" y="80"/>
-            <use href="#cam" x="240" y="80"/>
-            <use href="#cam" x="390" y="80"/>
-            <!-- smudge on first -->
-            <ellipse cx="98" cy="86" rx="10" ry="6" fill="#c8691c" opacity="0.5"/>
-            <!-- wipe on first -->
-            <path d="M120 50 q20 -20 40 0" stroke="#c8691c" stroke-width="3" fill="none" stroke-dasharray="5 4"/>
-            <text x="90" y="140" font-size="15" fill="#333" text-anchor="middle">Live view</text>
-            <text x="240" y="140" font-size="15" fill="#333" text-anchor="middle">Toolhead</text>
-            <text x="390" y="140" font-size="15" fill="#333" text-anchor="middle">BirdsEye</text>
-            <text x="240" y="180" font-size="13" fill="#666" text-anchor="middle">one gentle wipe each, no pressing or scrubbing</text>
+          <svg class="ill" viewBox="0 0 480 200" role="img" aria-label="Three cameras: live view, toolhead and BirdsEye. Gently wipe each smudged lens with a cleaning wipe until it is clear.">
+            <g transform="translate(84 80)">
+            <rect class="o surface" x="-44" y="-32" width="88" height="64" rx="13"/>
+            <circle class="blue" cx="32" cy="-21" r="2.5"/>
+            <circle class="o lens" r="22"/>
+            <circle class="blue" r="13"/>
+            <circle class="lens" r="6"/>
+            <circle class="on" cx="-6" cy="-7" r="3"/>
+            <path class="residue" opacity="0.6" d="M-12 2 q4 -12 16 -8 q12 -2 10 8 q2 10 -12 9 q-12 2 -14 -9 Z"/>
+            </g>
+            <g transform="translate(240 80)">
+            <rect class="o surface" x="-44" y="-32" width="88" height="64" rx="13"/>
+            <circle class="blue" cx="32" cy="-21" r="2.5"/>
+            <circle class="o lens" r="22"/>
+            <circle class="blue" r="13"/>
+            <circle class="lens" r="6"/>
+            <circle class="on" cx="-6" cy="-7" r="3"/>
+            <path class="o surface" d="M-2 -20 L36 -26 L42 14 L4 22 Z"/><path class="l-sub" stroke-width="1.5" d="M8 -12 L34 -16 M10 0 L36 -4 M12 12 L36 8"/>
+            </g>
+            <path class="l-warm" stroke-width="2.5" d="M258 30 q16 4 22 18 M266 20 q20 6 28 24"/>
+            <g transform="translate(396 80)">
+            <rect class="o surface" x="-44" y="-32" width="88" height="64" rx="13"/>
+            <circle class="blue" cx="32" cy="-21" r="2.5"/>
+            <circle class="o lens" r="22"/>
+            <circle class="blue" r="13"/>
+            <circle class="lens" r="6"/>
+            <circle class="on" cx="-6" cy="-7" r="3"/>
+            </g>
+            <path class="warm" d="M432 27 q1.3499999999999999 7.6499999999999995 9 9 q-7.6499999999999995 1.3499999999999999 -9 9 q-1.3499999999999999 -7.6499999999999995 -9 -9 q7.6499999999999995 -1.3499999999999999 9 -9 Z"/>
+            <path class="warm" d="M448 51 q0.75 4.25 5 5 q-4.25 0.75 -5 5 q-0.75 -4.25 -5 -5 q4.25 -0.75 5 -5 Z"/>
+            <path class="l-sub" stroke-width="2" d="M140 80 H152 l-5 -5 M152 80 l-5 5 M300 80 H312 l-5 -5 M312 80 l-5 5"/>
+            <text class="t-b" x="84" y="138" text-anchor="middle">Live view</text>
+            <text class="t-s" x="84" y="156" text-anchor="middle">smudged</text>
+            <text class="t-b" x="240" y="138" text-anchor="middle">Toolhead</text>
+            <text class="t-s" x="240" y="156" text-anchor="middle">one gentle wipe</text>
+            <text class="t-b" x="396" y="138" text-anchor="middle">BirdsEye</text>
+            <text class="t-s" x="396" y="156" text-anchor="middle">clear</text>
+            <text class="t-s" x="240" y="188" text-anchor="middle">wipe all three the same way, no pressing or scrubbing</text>
           </svg>
           <figcaption>Smudges can trigger false spaghetti or first-layer warnings.</figcaption>
         </figure>
@@ -197,29 +232,28 @@
       <li class="step">
         <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Clear the AMS inlets and check the PTFE tubes</h3><span class="time">~10 min</span></div>
         <figure>
-          <svg viewBox="0 0 480 240" role="img" aria-label="Pick filament bits out of the AMS inlets with tweezers. A straight PTFE tube is fine; a bent or kinked one needs straightening or replacing.">
-            <!-- AMS front with inlets -->
-            <rect x="20" y="40" width="200" height="120" rx="10" fill="#fff" stroke="#333" stroke-width="3"/>
-            <g fill="#e9eef1" stroke="#333" stroke-width="2">
-              <circle cx="60" cy="100" r="14"/><circle cx="100" cy="100" r="14"/><circle cx="140" cy="100" r="14"/><circle cx="180" cy="100" r="14"/>
-            </g>
-            <g fill="#c8691c"><circle cx="97" cy="96" r="3"/><circle cx="104" cy="104" r="2.5"/></g>
-            <text x="120" y="190" font-size="15" fill="#333" text-anchor="middle">AMS inlets</text>
-            <text x="120" y="208" font-size="13" fill="#666" text-anchor="middle">pick out any filament bits</text>
-            <!-- tweezers -->
-            <path d="M100 96 L150 20 M106 98 L162 24" stroke="#555" stroke-width="3" stroke-linecap="round"/>
-            <line x1="250" y1="20" x2="250" y2="230" stroke="#ddd" stroke-width="2"/>
-            <!-- straight tube -->
-            <path d="M280 60 H440" stroke="#ddd" stroke-width="14" stroke-linecap="round"/>
-            <path d="M280 60 H440" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
-            <text x="280" y="92" font-size="15" fill="#333">Straight, smooth</text>
-            <text x="280" y="110" font-size="13" fill="#666">fine</text>
-            <!-- warped tube -->
-            <path d="M280 160 C320 160 330 130 360 150 S410 190 440 160" stroke="#ddd" stroke-width="14" fill="none" stroke-linecap="round"/>
-            <path d="M280 160 C320 160 330 130 360 150 S410 190 440 160" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>
-            <circle cx="360" cy="150" r="22" fill="none" stroke="#c8691c" stroke-width="2.5" stroke-dasharray="5 4"/>
-            <text x="280" y="210" font-size="15" fill="#333">Warped or kinked</text>
-            <text x="280" y="228" font-size="13" fill="#666">straighten or replace</text>
+          <svg class="ill" viewBox="0 0 480 244" role="img" aria-label="Pick filament bits out of the AMS inlets with tweezers. A straight PTFE tube is fine; a bent or kinked one needs straightening or replacing.">
+            <rect class="o surface" x="16" y="52" width="208" height="104" rx="12"/>
+            <path class="l-sub" stroke-width="1.5" d="M16 76 H224"/>
+            <circle class="o metal" cx="54" cy="112" r="15"/><circle class="o2 lens" cx="54" cy="112" r="7"/><circle class="o metal" cx="98" cy="112" r="15"/><circle class="o2 lens" cx="98" cy="112" r="7"/><circle class="o metal" cx="142" cy="112" r="15"/><circle class="o2 lens" cx="142" cy="112" r="7"/><circle class="o metal" cx="186" cy="112" r="15"/><circle class="o2 lens" cx="186" cy="112" r="7"/>
+            <path class="l-warm" stroke-width="4" d="M97 113 L103 104"/>
+            <circle class="warm" cx="93" cy="118" r="2.5"/>
+            <path class="o2 metal" d="M100 103 L150 12 L158 16 Z"/>
+            <path class="o2 metal" d="M106 106 L164 20 L171 26 Z"/>
+            <text class="t-b" x="120" y="186" text-anchor="middle">AMS inlets</text>
+            <text class="t-s" x="120" y="204" text-anchor="middle">pick out any filament bits</text>
+            <path class="l-line" stroke-width="2" d="M246 16 V228"/>
+            <path class="l-ink" stroke-width="15" d="M270 56 H414"/>
+            <path class="l-surface" stroke-width="10" d="M270 56 H414"/>
+            <g transform="translate(446 56)"><circle class="good" r="11"/><path class="l-on" stroke-width="2.5" d="M-5 0.5 l3.5 3.5 l6.5 -7.5"/></g>
+            <text class="t-b" x="266" y="92">Straight and smooth</text>
+            <text class="t-s" x="266" y="110">fine</text>
+            <path class="l-ink" stroke-width="15" d="M270 166 C308 166 318 136 346 154 S388 190 414 166"/>
+            <path class="l-surface" stroke-width="10" d="M270 166 C308 166 318 136 346 154 S388 190 414 166"/>
+            <circle class="l-warm" stroke-width="2.5" stroke-dasharray="5 5" cx="346" cy="154" r="24"/>
+            <g transform="translate(446 162)"><circle class="bad" r="11"/><path class="l-on" stroke-width="2.5" d="M-4 -4 L4 4 M4 -4 L-4 4"/></g>
+            <text class="t-b" x="266" y="212">Warped or kinked</text>
+            <text class="t-s" x="266" y="230">straighten or replace</text>
           </svg>
           <figcaption>Chamber heat can soften the tubes. A kink adds drag and causes loading failures.</figcaption>
         </figure>
