@@ -1,4 +1,6 @@
 :root {
+  color-scheme: light dark;
+  --bg: #fff;
   --ink: rgba(0, 0, 0, 0.87);
   --muted: rgba(0, 0, 0, 0.6);
   --line: rgba(0, 0, 0, 0.12);
@@ -13,9 +15,9 @@ html {
   font-size: 16px;
   line-height: 1.55;
 }
-body { margin: 0; }
+body { background: var(--bg); margin: 0; }
 a { color: var(--accent); }
-a:hover { color: #000; }
+a:hover { color: var(--hover, #000); }
 .page {
   margin: 0 auto;
   max-width: 44rem;
@@ -42,6 +44,7 @@ h3 { font-size: 1.1rem; font-weight: 600; margin: 0 0 0.5rem; }
   transition: border-color 0.15s, box-shadow 0.15s;
 }
 .card:hover { border-color: var(--accent); box-shadow: 0 2px 12px rgba(63, 111, 140, 0.15); color: inherit; }
+.card:hover .go { color: var(--hover, #000); }
 .card svg { display: block; height: auto; margin-bottom: 0.75rem; width: 100%; }
 .card h2 { margin: 0 0 0.25rem; }
 .card p { color: var(--muted); margin: 0 0 0.75rem; }
@@ -109,7 +112,43 @@ footer { color: var(--muted); font-size: 0.8rem; margin-top: 3rem; }
 /* svg text */
 svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
 
+/* dark mode: follows the device setting */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12181c;
+    --ink: rgba(255, 255, 255, 0.88);
+    --muted: rgba(255, 255, 255, 0.62);
+    --line: rgba(255, 255, 255, 0.14);
+    --accent: #7fb0cf;
+    --hover: #fff;
+    --tint: #1b252b;
+    --warn-bg: #2f2516;
+  }
+  .step-head::before { background: #3f6f8c; }
+  .card:hover { box-shadow: 0 2px 14px rgba(127, 176, 207, 0.18); }
+  /* recolor the diagrams' hard-coded light palette */
+  svg [fill="#333"] { fill: #d6dde2; }
+  svg [stroke="#333"] { stroke: #d6dde2; }
+  svg [fill="#666"] { fill: #9aa7b0; }
+  svg [fill="#555"] { fill: #8a969e; }
+  svg [stroke="#555"] { stroke: #8a969e; }
+  svg [fill="#fff"] { fill: #223039; }
+  svg [stroke="#fff"] { stroke: #223039; }
+  svg [fill="#f4f7f9"] { fill: #1b252b; }
+  svg [fill="#e9eef1"] { fill: #33434d; }
+  svg [fill="#bfc6cc"] { fill: #5d6c76; }
+  svg [fill="#9aa3aa"] { fill: #46535c; }
+  svg [stroke="#9aa3aa"] { stroke: #46535c; }
+  svg [stroke="#ddd"] { stroke: #3b4952; }
+  svg [fill="#3f6f8c"] { fill: #6fa3c2; }
+  svg [stroke="#3f6f8c"] { stroke: #6fa3c2; }
+  svg [fill="#2f4f62"] { fill: #4d7a94; }
+  svg [fill="#5a3a1a"], svg [fill="#7a4a1e"] { fill: #a86a34; }
+  svg [stroke="#7a4a1e"] { stroke: #a86a34; }
+}
+
 @media print {
+  :root { color-scheme: light; }
   .page { max-width: none; padding: 0; }
   .step { break-inside: avoid; }
   figure { background: none; border: 1px solid var(--line); }
