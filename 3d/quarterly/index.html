@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Every-3-months H3C maintenance — Jordan LaPointe</title>
-  <meta name="description" content="Illustrated two-hour quarterly maintenance walkthrough for the Bambu Lab H3C: Y and Z axes, toolhead cam and ToolLock pin, Swaptek rack, XY idler pulleys, fans, enclosure and AMS 3H.">
+  <meta name="description" content="Illustrated two-and-a-half-hour quarterly maintenance walkthrough for the Bambu Lab H3C: Y and Z axes, toolhead cam and ToolLock pin, Swaptek rack, XY idler pulleys, fans, enclosure and AMS 3H.">
   <meta name="color-scheme" content="light dark">
   <link rel="stylesheet" href="/3d/style.css?v=94a07608">
 </head>
@@ -15,34 +15,35 @@
     <h1>Every-3-months maintenance</h1>
     <p class="lede">The deeper service: lubricate everything that moves, clear the dust out, then recalibrate. Do the <a href="/3d/monthly/">monthly walkthrough</a> first, since it's due the same day.</p>
     <ul class="meta">
-      <li>About 2 hours</li>
+      <li>About 2½ hours</li>
       <li>Every 3 months, or ~360 print hours</li>
       <li>9 steps</li>
     </ul>
 
     <h2>You'll need</h2>
     <ul class="tools">
-      <li>Lubricant oil (in the toolbox)</li>
-      <li>Lubricant grease (in the toolbox)</li>
-      <li>Lint-free cloth and 70% isopropyl alcohol</li>
-      <li>Cotton swabs</li>
+      <li>Lubricant oil and lubricant grease (in the toolbox)</li>
+      <li>Grease for Toolhead</li>
+      <li>Noise-reducing grease for the AMS gears</li>
+      <li>Toolhead Motor Release Socket (in the toolbox)</li>
+      <li>H2.0 hex key</li>
+      <li>Phillips screwdriver</li>
+      <li>Cleaning wipes and cotton swabs</li>
       <li>Small soft brush</li>
-      <li>Can of compressed air or a hand blower</li>
+      <li>Hair dryer (handy for the AMS inlets)</li>
       <li>Vacuum with a narrow nozzle</li>
-      <li>Hex keys from the toolbox</li>
-      <li>Flashlight</li>
     </ul>
 
     <div class="note warn">
-      <p><strong>Oil or grease?</strong> Oil goes on rails, rods, bearings and pulleys. Grease goes only on the Z lead screws and the toolhead's cam and ToolLock pin. Mixing them up attracts dust and gums parts up.</p>
-      <p>Switch off and unplug the printer for steps 1 to 8. Step 9 needs it back on.</p>
+      <p><strong>Oil or grease?</strong> Oil goes on rails, rods, bearings and pulleys. Grease goes only on the Z lead screws, the toolhead's cam and ToolLock pin, and the AMS gears. Never put grease on the X or Y axes.</p>
+      <p><strong>Before you switch off,</strong> use the screen to unload all filament from the AMS (<strong>Select All → Unload</strong>), then lower the bed and raise the gantry so the toolhead and pulleys are easy to reach. Then switch off and unplug the printer for steps 1 to 8. Step 9 needs it back on.</p>
     </div>
 
     <ol class="steps">
       <li class="step">
         <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Clean and oil the Y rails</h3><span class="time">~15 min</span></div>
         <figure>
-          <svg class="ill" viewBox="0 0 480 236" role="img" aria-label="Top view of the printer. Wipe the left and right Y rails, add a few drops of oil along each, then push the gantry front to back.">
+          <svg class="ill" viewBox="0 0 480 236" role="img" aria-label="Top view of the printer. Wipe the left and right Y rails, add a few drops of oil along each, then move the toolhead front to back.">
             <rect class="o soft" x="90" y="16" width="300" height="184" rx="12"/>
             <rect class="o metal" x="102" y="28" width="16" height="160" rx="4"/>
             <rect class="o metal" x="362" y="28" width="16" height="160" rx="4"/>
@@ -57,21 +58,21 @@
             <text class="t-s" x="46" y="122" text-anchor="middle">left</text>
             <text class="t-b" x="434" y="104" text-anchor="middle">Y rail</text>
             <text class="t-s" x="434" y="122" text-anchor="middle">right</text>
-            <text class="t-s" x="240" y="226" text-anchor="middle">wipe, a few single drops, push the gantry front to back</text>
+            <text class="t-s" x="240" y="226" text-anchor="middle">wipe, a few single drops, move the toolhead front to back</text>
           </svg>
           <figcaption>Same routine as the monthly X rail, on both sides of the printer.</figcaption>
         </figure>
         <ol class="do">
           <li>Wipe the old oil and dust off both Y rails with a lint-free cloth.</li>
           <li>Add a few single drops of oil along each rail, spread out evenly.</li>
-          <li>Push the gantry slowly all the way to the front and back several times to spread the oil.</li>
+          <li>Move the toolhead slowly all the way to the front and back several times to spread the oil.</li>
           <li>Wipe off any excess.</li>
         </ol>
         <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/lubricate-x-y-z-axis">Bambu's H3C XYZ lubrication guide</a></p>
       </li>
 
       <li class="step">
-        <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Grease the Z lead screws and oil the Z rods</h3><span class="time">~20 min</span></div>
+        <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Grease the 3 Z lead screws and oil the Z rods</h3><span class="time">~20 min</span></div>
         <figure>
           <svg class="ill" viewBox="0 0 480 236" role="img" aria-label="Left: the threaded Z lead screw gets a thin layer of grease. Right: the smooth Z rod gets a drop of oil.">
             <rect class="o metal" x="112" y="20" width="18" height="176" rx="3"/>
@@ -98,21 +99,21 @@
             <text class="t-b" x="357" y="216" text-anchor="middle">Z rod</text>
             <text class="t-s" x="357" y="232" text-anchor="middle">a drop of oil, no grease</text>
           </svg>
-          <figcaption>Threads get grease, smooth rods get oil. Move the bed to reach the whole length.</figcaption>
+          <figcaption>Threads get grease, smooth rods get oil. All three lead screws need it.</figcaption>
         </figure>
         <ol class="do">
-          <li>Wipe old grease and dust off each Z lead screw with a cloth.</li>
-          <li>Spread a thin, even layer of grease along the threads. A little goes a long way.</li>
-          <li>Wipe each smooth Z rod, then add a drop or two of oil.</li>
-          <li>Move the bed up and down by hand (slowly, it's heavy) so the nut and bearings spread the grease and oil, then wipe off any that squeezes out.</li>
+          <li>Wipe old grease, dust and debris off each of the three Z lead screws with a cleaning wipe.</li>
+          <li>Apply small amounts of grease at intervals along the threads of all three.</li>
+          <li>Wipe each smooth Z rod, then add a small amount of oil.</li>
+          <li>No need to move the bed by hand. The calibration in step 9 runs it up and down and spreads the grease.</li>
         </ol>
         <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/lubricate-x-y-z-axis">Bambu's H3C XYZ lubrication guide</a></p>
       </li>
 
       <li class="step">
-        <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Grease the toolhead cam and ToolLock pin</h3><span class="time">~15 min</span></div>
+        <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Grease the toolhead cam and ToolLock pin</h3><span class="time">~20 min</span></div>
         <figure>
-          <svg class="ill" viewBox="0 0 480 236" role="img" aria-label="Toolhead with its cover off. A small dab of grease goes on the pitch-change cam and on the ToolLock pin.">
+          <svg class="ill" viewBox="0 0 480 236" role="img" aria-label="Toolhead with its front left cover off. Grease goes on the side of the pitch-change cam and on the ToolLock pin's teeth and sloped surface.">
             <rect class="o surface" x="60" y="20" width="220" height="176" rx="14"/>
             <rect class="o2 soft" x="76" y="36" width="188" height="144" rx="8" stroke-dasharray="6 5"/>
             <path class="o brass" d="M150 66 a34 34 0 1 1 -2 68 q-30 -6 -44 -34 q14 -28 46 -34 Z"/>
@@ -125,7 +126,7 @@
             <path class="l-sub" stroke-width="1.5" d="M232 92 L310 72"/>
             <text class="t-b" x="150" y="214" text-anchor="middle">pitch-change cam</text>
             <text class="t-b" x="316" y="66">ToolLock pin</text>
-            <text class="t-s" x="316" y="84">a small dab of grease</text>
+            <text class="t-s" x="316" y="84">grease the teeth and slope</text>
             <text class="t-s" x="316" y="214">cover off, simplified</text>
             <g transform="translate(370 160) rotate(-20)">
               <rect class="o metal-dk" x="-13" y="-52" width="26" height="7" rx="2"/>
@@ -136,10 +137,12 @@
           <figcaption>These two parts take all the force of every tool swap. Dry ones cause failed swaps and clicking.</figcaption>
         </figure>
         <ol class="do">
-          <li>Follow Bambu's guide to take the cover off the toolhead and find the pitch-change cam and the ToolLock pin.</li>
-          <li>Wipe the old grease off both with a cotton swab.</li>
-          <li>Add a small dab of fresh grease to the cam's contact surface and to the ToolLock pin.</li>
-          <li>Put the cover back. Don't overdo it: extra grease collects dust and filament bits.</li>
+          <li>With the bed lowered and the gantry raised, take off the toolhead's front left cover (Bambu's toolhead front cover guide shows how).</li>
+          <li><strong>Cam:</strong> check for debris, then put a small amount of Grease for Toolhead on the side of the pitch-change cam.</li>
+          <li>Fit the Toolhead Motor Release Socket onto the H2.0 hex key and turn the motor shaft so the grease spreads all the way round the cam.</li>
+          <li><strong>ToolLock:</strong> unscrew the locking pin's limit screw, turn the ToolLock motor with the socket, and take the locking pin out.</li>
+          <li>Clean the pin, then grease its gear teeth and its sloped surface.</li>
+          <li>Put the pin back, tighten the limit screw, and turn the motor back and forth with the socket to work the grease in. Refit the cover.</li>
         </ol>
         <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/periodic-maintenance">Bambu's H3C regular maintenance guide</a></p>
       </li>
@@ -147,7 +150,7 @@
       <li class="step">
         <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Oil the Swaptek rack bearings</h3><span class="time">~10 min</span></div>
         <figure>
-          <svg class="ill" viewBox="0 0 480 220" role="img" aria-label="The Swaptek rack holding the parked PrintTools. A single drop of oil goes on each bearing point, then excess is wiped off.">
+          <svg class="ill" viewBox="0 0 480 220" role="img" aria-label="The Swaptek rack holding the parked PrintTools. A drop of oil goes on the bearing at each end, then the rack is pushed up and down.">
             <rect class="o metal" x="30" y="132" width="420" height="18" rx="4"/>
             <path class="l-metal-dk" stroke-width="3" d="M38 141 H442"/>
             <g>
@@ -163,22 +166,23 @@
             <path class="l-sub" stroke-width="1.5" d="M57 174 L57 190 M423 174 L423 190"/>
             <text class="t-b" x="57" y="208" text-anchor="middle">bearing</text>
             <text class="t-b" x="423" y="208" text-anchor="middle">bearing</text>
-            <text class="t-b" x="240" y="34" text-anchor="middle">Swaptek rack with parked PrintTools</text>
-            <text class="t-s" x="240" y="196" text-anchor="middle">one drop each, wipe the excess</text>
+            <text class="t-b" x="240" y="24" text-anchor="middle">Swaptek rack with parked PrintTools</text>
+            <text class="t-s" x="240" y="44" text-anchor="middle">a drop on each end, then push the rack up and down</text>
+            
           </svg>
-          <figcaption>Simplified. The rack's exact bearing points are shown in Bambu's photos.</figcaption>
+          <figcaption>Keeps the bearings at both ends of the rack from wearing and rusting. Simplified drawing.</figcaption>
         </figure>
         <ol class="do">
-          <li>Find the Swaptek rack's bearing points using Bambu's guide.</li>
-          <li>Wipe away old oil and dust with a cloth or swab.</li>
-          <li>Add a single drop of oil to each bearing point.</li>
+          <li>Wipe both ends of the Swaptek rack (where its bearings are) with a clean paper towel.</li>
+          <li>Add one drop of oil at each end.</li>
+          <li>Push and pull the rack up and down to work the oil into the bearings.</li>
           <li>Wipe off anything that drips, so it can't reach the PrintTools.</li>
         </ol>
         <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/periodic-maintenance">Bambu's H3C regular maintenance guide</a></p>
       </li>
 
       <li class="step">
-        <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Oil the 12 XY idler pulleys</h3><span class="time">~15 min</span></div>
+        <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Oil the 12 XY idler pulleys</h3><span class="time">~25 min</span></div>
         <figure>
           <svg class="ill" viewBox="0 0 480 220" role="img" aria-label="An idler pulley with the belt wrapped around it. A drop of oil goes where the pulley meets its axle. Repeat for all 12.">
             <path class="l-ink" stroke-width="12" d="M40 70 H180 a40 40 0 0 1 0 80 H40"/>
@@ -203,10 +207,11 @@
           <figcaption>Squeaking or grinding on fast moves usually means these are dry.</figcaption>
         </figure>
         <ol class="do">
-          <li>Find all 12 XY idler pulleys with Bambu's guide. A flashlight helps.</li>
-          <li>Wipe off dust and belt debris around each one.</li>
-          <li>Add one drop of oil where the pulley meets its axle. Keep oil off the belt teeth.</li>
-          <li>Move the toolhead around by hand to spin the pulleys and spread the oil, then wipe any excess.</li>
+          <li><strong>On the X axis:</strong> wipe any dirt off each idler pulley, then add a little oil. The lower and right pulleys are done the same way.</li>
+          <li><strong>Front:</strong> remove the AMS magnetic side cover and oil the 2 pulleys there.</li>
+          <li><strong>Rear:</strong> loosen the pulley bracket's screws with the H2.0 hex key and take the pulley out. Wipe it, oil the bearing, and put it back.</li>
+          <li><strong>Tensioner:</strong> the 2 pulleys at the belt tensioner need the rear panel off. Oil the top of each.</li>
+          <li>Slide the toolhead left and right to work the oil into the bearings. Keep oil off the belt teeth.</li>
         </ol>
         <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/idle-gear">Bambu's H3C XY idler pulley guide</a></p>
       </li>
@@ -214,7 +219,7 @@
       <li class="step">
         <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Clean the fans</h3><span class="time">~15 min</span></div>
         <figure>
-          <svg class="ill" viewBox="0 0 480 220" role="img" aria-label="Hold the fan blades still with a finger, then brush and blow the dust out in short bursts.">
+          <svg class="ill" viewBox="0 0 480 220" role="img" aria-label="Hold the fan blades still with a finger and brush the dust off them.">
             <g transform="translate(150 106)">
               <rect class="o surface" x="-74" y="-74" width="148" height="148" rx="16"/>
               <circle class="o soft" r="62"/>
@@ -228,22 +233,22 @@
             <path class="o surface" d="M140 108 q-6 -20 4 -26 q8 -2 10 10 l4 20 q-6 6 -18 -4 Z"/>
             <path class="l-sub" stroke-width="1.5" d="M138 84 L100 30"/>
             <text class="t-s" x="20" y="24">hold the blades still</text>
-            <g transform="translate(330 80)">
-              <rect class="o blue-soft" x="0" y="-16" width="70" height="32" rx="8"/>
-              <rect class="o metal-dk" x="-24" y="-6" width="24" height="12" rx="2"/>
-              <rect class="o blue" x="56" y="-28" width="14" height="12" rx="2"/>
+            <g transform="translate(262 34) rotate(30)">
+              <rect x="0" y="0" width="10" height="56" rx="4" class="o2 surface"/>
+              <rect x="-4" y="56" width="18" height="8" class="metal-dk"/>
+              <path class="l-warm" stroke-width="2.5" d="M-4 64 v16 M0 64 v18 M4 64 v18 M8 64 v18 M12 64 v16"/>
             </g>
-            <path class="l-sub" stroke-width="2" stroke-dasharray="4 6" d="M300 80 L238 90 M300 74 L240 70 M300 86 L244 108"/>
-            <text class="t-b" x="330" y="140">short bursts</text>
-            <text class="t-s" x="330" y="158">from a little distance</text>
+            <text class="t-b" x="300" y="140">brush the blades</text>
+            <text class="t-s" x="300" y="158">part cooling, hotend</text>
+            <text class="t-s" x="300" y="176">and chamber fans</text>
           </svg>
-          <figcaption>Letting a fan spin freely under compressed air can over-speed and damage it.</figcaption>
+          <figcaption>Dust slows fans down or jams them. Simplified drawing.</figcaption>
         </figure>
         <ol class="do">
-          <li>Check every fan you can reach: the toolhead's cooling fans, the auxiliary part-cooling fan and the chamber fans.</li>
-          <li>Hold the blades still with a finger or a swab.</li>
-          <li>Brush the dust off the blades and grills, then blow it out with short bursts of air.</li>
-          <li>Pick out any filament strings caught in the blades with tweezers.</li>
+          <li><strong>Part cooling fan:</strong> remove its 4 screws with a Phillips screwdriver. Two are hidden under stickers. Slide a screwdriver into the air outlet and gently pry the fan open, without pulling on the cables, then brush out the dust.</li>
+          <li><strong>Hotend cooling fan:</strong> gently brush the blades until there's no dust left.</li>
+          <li><strong>Chamber cooling fan:</strong> loosen the 4 screws on its air intake, take the intake off, and brush the blades.</li>
+          <li>Hold the blades still while you brush, and put everything back together.</li>
         </ol>
         <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/periodic-maintenance">Bambu's H3C regular maintenance guide</a></p>
       </li>
@@ -277,36 +282,39 @@
       </li>
 
       <li class="step">
-        <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Clean the AMS 3H gears and dryer fan</h3><span class="time">~15 min</span></div>
+        <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Service the AMS 3H</h3><span class="time">~40 min</span></div>
         <figure>
-          <svg class="ill" viewBox="0 0 480 220" role="img" aria-label="Left: brush filament dust out of the AMS feeder gear teeth. Right: blow dust off the dryer fan grill.">
+          <svg class="ill" viewBox="0 0 480 220" role="img" aria-label="Left: noise-reducing grease goes on the AMS loading gears. Right: brush the dust off the dryer fan blades.">
             <g transform="translate(110 104)">
               <path class="o metal" d="M-6 -50 h12 l2 10 l10 4 l8 -7 l9 9 l-7 8 l4 10 l10 2 v12 l-10 2 l-4 10 l7 8 l-9 9 l-8 -7 l-10 4 l-2 10 h-12 l-2 -10 l-10 -4 l-8 7 l-9 -9 l7 -8 l-4 -10 l-10 -2 v-12 l10 -2 l4 -10 l-7 -8 l9 -9 l8 7 l10 -4 Z"/>
               <circle class="o2 metal-dk" r="12"/>
-              <g class="residue" opacity="0.7"><circle cx="-30" cy="-26" r="3"/><circle cx="-38" cy="-8" r="2.5"/><circle cx="-34" cy="12" r="2"/></g>
+              <path class="o2 surface" d="M-4 -50 q4 -8 10 0 q2 6 -10 0 Z"/>
             </g>
-            <g transform="translate(190 50) rotate(30)">
-              <rect x="0" y="0" width="10" height="56" rx="4" class="o2 surface"/>
-              <rect x="-4" y="56" width="18" height="8" class="metal-dk"/>
-              <path class="l-warm" stroke-width="2.5" d="M-4 64 v16 M0 64 v18 M4 64 v18 M8 64 v18 M12 64 v16"/>
+            <g transform="translate(206 76) rotate(30)">
+              <rect class="o metal-dk" x="-13" y="-52" width="26" height="7" rx="2"/>
+              <rect class="o sponge" x="-13" y="-46" width="26" height="50" rx="5"/>
+              <path class="o surface" d="M-5 4 h10 l-2 16 h-6 Z"/>
             </g>
-            <text class="t-b" x="110" y="190" text-anchor="middle">feeder gears</text>
-            <text class="t-s" x="110" y="208" text-anchor="middle">brush the teeth clean</text>
+            <text class="t-b" x="110" y="190" text-anchor="middle">loading gears</text>
+            <text class="t-s" x="110" y="208" text-anchor="middle">noise-reducing grease, all 5 sets</text>
             <path class="l-line" stroke-width="2" d="M260 16 V204"/>
             <rect class="o surface" x="300" y="40" width="130" height="110" rx="12"/>
             <circle class="o soft" cx="365" cy="95" r="42"/>
             <path class="l-sub" stroke-width="2" d="M323 95 H407 M365 53 V137 M335 65 L395 125 M395 65 L335 125"/>
             <g class="residue" opacity="0.7"><circle cx="344" cy="80" r="3"/><circle cx="384" cy="112" r="2.5"/><circle cx="374" cy="70" r="2"/></g>
             <text class="t-b" x="365" y="190" text-anchor="middle">dryer fan</text>
-            <text class="t-s" x="365" y="208" text-anchor="middle">brush, then short bursts of air</text>
+            <text class="t-s" x="365" y="208" text-anchor="middle">brush until it spins freely</text>
           </svg>
-          <figcaption>Dust on the gears slips the filament. A clogged dryer fan dries filament slowly.</figcaption>
+          <figcaption>Debris in the inlets adds drag on every load. A dusty dryer fan slows down or stops.</figcaption>
         </figure>
         <ol class="do">
-          <li>Unload the filament and take the spools out of the AMS 3H.</li>
-          <li>Brush filament dust off the feeder gears in each slot. Turn them by hand to reach every tooth.</li>
-          <li>Brush the dryer fan grill, then blow it out with short bursts of air.</li>
-          <li>Put the spools back and reload.</li>
+          <li>Check the AMS shows <strong>Empty</strong> (you unloaded it before switching off).</li>
+          <li><strong>Inlets:</strong> take off the filament funnel units following Bambu's inlet replacement guide. Clean out debris with a brush or hair dryer, then push a piece of filament through each to make sure it's clear.</li>
+          <li><strong>Loading gears:</strong> apply noise-reducing grease to the gear surfaces of the filament inlet assembly. There are 5 sets, so don't miss any.</li>
+          <li><strong>Air flaps:</strong> lightly grease the gears of the air inlet and outlet assembly so the flaps switch properly.</li>
+          <li><strong>Dryer fan:</strong> remove the left and right magnetic side panels and loosen the AMS's 4 fixing screws. Tuck each filament end into its spool's side hole, take the spools out, then lift the AMS off by its front and back.</li>
+          <li>Remove the heating unit (Bambu's heating unit guide shows how) and brush the fan blades until they're clean and spin freely.</li>
+          <li>Put the AMS back together, refit it and tighten its screws.</li>
         </ol>
         <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/ams_3h">Bambu's AMS 3H maintenance guide</a></p>
       </li>
@@ -314,10 +322,10 @@
       <li class="step">
         <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Power on and recalibrate</h3><span class="time">~20 min</span></div>
         <figure>
-          <svg class="ill" viewBox="0 0 480 200" role="img" aria-label="On the printer's screen, run calibration with Vibration Compensation ticked, then print a small test.">
+          <svg class="ill" viewBox="0 0 480 200" role="img" aria-label="On the printer's screen, open Calibration, then Print Calibration, tick Vibration Compensation and start it.">
             <rect class="o surface" x="100" y="20" width="280" height="160" rx="14"/>
             <rect class="o soft" x="116" y="36" width="248" height="128" rx="6"/>
-            <text class="t-b" x="136" y="62">Calibration</text>
+            <text class="t-b" x="136" y="62">Calibration › Print Calibration</text>
             <rect class="blue" x="136" y="80" width="16" height="16" rx="3"/><path class="l-on" stroke-width="2.5" d="M139 88 l3.5 3.5 l6 -7"/>
             <text x="162" y="94">Vibration Compensation</text>
             <rect class="o2 surface" x="136" y="108" width="16" height="16" rx="3"/>
@@ -328,8 +336,8 @@
           <figcaption>Fresh lubrication changes how the axes move, so the printer should re-measure.</figcaption>
         </figure>
         <ol class="do">
-          <li>Plug the printer in and switch it on.</li>
-          <li>On the screen, open the calibration menu, tick <strong>Vibration Compensation</strong> and start it. Stay clear while the axes move.</li>
+          <li>Plug the printer in, switch it on and reload your filament.</li>
+          <li>On the screen, tap <strong>Calibration → Print Calibration → Vibration Compensation</strong> and start it. Stay clear while the axes move. This also spreads the new grease on the Z lead screws.</li>
           <li>Run a small test print and listen for squeaks or clicks during tool swaps.</li>
         </ol>
       </li>

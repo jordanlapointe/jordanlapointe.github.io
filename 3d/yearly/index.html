@@ -36,45 +36,47 @@
     </ul>
 
     <div class="note warn">
-      <p><strong>Before you start:</strong> let the bed and hotends cool, then switch off and unplug the printer. Every step here is done cold.</p>
+      <p><strong>Before you start:</strong> with the printer on, home all axes, then tap the lower-heatbed icon on the screen to lower the bed all the way. Let the bed and hotends cool, then switch off and unplug the printer. Every step here is done cold.</p>
     </div>
 
     <ol class="steps">
       <li class="step">
         <div class="step-head"><label class="step-check" title="Mark step done"><input type="checkbox" aria-label="Mark step done"><span class="num" aria-hidden="true"></span></label><h3>Replace the chamber air filter</h3><span class="time">~15 min</span></div>
         <figure>
-          <svg class="ill" viewBox="0 0 480 236" role="img" aria-label="Slide the old, darkened filter out of its housing and slide the new one in, with its airflow arrow matching the housing.">
+          <svg class="ill" viewBox="0 0 480 236" role="img" aria-label="Pull the old, darkened filter out of its slot by its ribbons and push the new one in with the ribbons facing you.">
             <rect class="o surface" x="150" y="40" width="180" height="120" rx="12"/>
             <rect class="o soft" x="166" y="56" width="148" height="88" rx="6"/>
-            <text class="t-s" x="240" y="104" text-anchor="middle">filter housing</text>
-            <g transform="translate(20 70)">
+            <text class="t-s" x="240" y="98" text-anchor="middle">filter slot</text>
+            <text class="t-s" x="240" y="116" text-anchor="middle">left chamber wall</text>
+            <g transform="translate(8 70)">
               <rect class="o metal-dk" x="0" y="0" width="108" height="76" rx="6"/>
               <rect class="residue" x="8" y="8" width="92" height="60" rx="3" opacity="0.65"/>
+              <rect class="blue" x="-6" y="30" width="10" height="16" rx="2"/><rect class="blue" x="104" y="30" width="10" height="16" rx="2"/>
               <path class="l-ink" stroke-width="1.5" opacity="0.5" d="M20 8 V68 M32 8 V68 M44 8 V68 M56 8 V68 M68 8 V68 M80 8 V68 M92 8 V68"/>
             </g>
             <path class="l-warm" stroke-width="3" d="M150 108 L136 108"/><path class="warm" d="M128 108 L139 102.5 L139 113.5 Z"/>
             <text class="t-b" x="74" y="176" text-anchor="middle">Old filter out</text>
-            <text class="t-s" x="74" y="194" text-anchor="middle">dark, smells of fumes</text>
-            <g transform="translate(352 70)">
+            <text class="t-s" x="74" y="194" text-anchor="middle">pull by both ribbons</text>
+            <g transform="translate(362 70)">
               <rect class="o metal" x="0" y="0" width="108" height="76" rx="6"/>
               <rect class="surface" x="8" y="8" width="92" height="60" rx="3"/>
               <path class="l-line" stroke-width="1.5" d="M20 8 V68 M32 8 V68 M44 8 V68 M56 8 V68 M68 8 V68 M80 8 V68 M92 8 V68"/>
-              <path class="l-blue" stroke-width="3" d="M36 38 H66"/><path class="blue" d="M74 38 L63 32.5 L63 43.5 Z"/>
+              <rect class="blue" x="-6" y="30" width="10" height="16" rx="2"/><rect class="blue" x="104" y="30" width="10" height="16" rx="2"/>
             </g>
             <path class="l-warm" stroke-width="3" d="M344 108 L338 108"/><path class="warm" d="M330 108 L341 102.5 L341 113.5 Z"/>
             <text class="t-b" x="406" y="176" text-anchor="middle">New filter in</text>
-            <text class="t-s" x="406" y="194" text-anchor="middle">airflow arrow matches</text>
-            <text class="t-s" x="240" y="226" text-anchor="middle">simplified: see Bambu's photos for where the housing is</text>
+            <text class="t-s" x="406" y="194" text-anchor="middle">ribbons facing you</text>
+            <text class="t-s" x="240" y="226" text-anchor="middle">pry the cover off first; simplified drawing</text>
           </svg>
-          <figcaption>The filter is rated for about 1,440 print hours. A smell during ABS or ASA prints means it's spent.</figcaption>
+          <figcaption>Bambu rates the filter for 1,440 print hours. A smell during ABS or ASA prints means it's spent.</figcaption>
         </figure>
         <ol class="do">
-          <li>Find the air filter housing and open its cover, following Bambu's guide.</li>
-          <li>Slide the old filter out and put it straight into a bag. It holds the fumes and fine particles it caught.</li>
-          <li>Vacuum or wipe out any dust inside the housing.</li>
-          <li>Slide the new filter in the same way round. If it's marked with an airflow arrow, match the one on the housing.</li>
-          <li>Close the cover until it sits flush. A gap lets unfiltered air leak past.</li>
-          <li>If the printer tracks filter life, reset it in its maintenance settings once it's back on.</li>
+          <li>The filter sits on the inside of the chamber's left wall, facing into the chamber, behind a removable cover. Lowering the bed uncovers it.</li>
+          <li>Gently pry the edge of the cover with a hex key or tweezers to unlock it, then lift the cover off.</li>
+          <li>Grip the ribbons on both ends of the old filter and pull it out. Put it straight into a bag.</li>
+          <li>Push the new filter into the slot with its ribbons facing you.</li>
+          <li>Hook the cover's left locking tab in first, then press the right edge until the cover closes.</li>
+          <li>Check that the cover sits flat and isn't lifting anywhere.</li>
         </ol>
         <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/replace-air-filter">Bambu's H3C air filter replacement guide</a></p>
       </li>
@@ -170,16 +172,17 @@
             </g>
             <g transform="translate(290 150)"><circle class="bad" r="11"/><path class="l-on" stroke-width="2.5" d="M-4 -4 L4 4 M4 -4 L-4 4"/></g>
             <text class="t-b" x="312" y="146">Oval or grooved</text>
-            <text class="t-s" x="312" y="164">cut back or replace</text>
+            <text class="t-s" x="312" y="164">replace</text>
             <text class="t-s" x="20" y="200">look into both ends of each tube</text>
           </svg>
           <figcaption>Filament slowly wears a groove inside the tube ends, which adds drag and causes loading failures.</figcaption>
         </figure>
         <ol class="do">
-          <li>Disconnect each PTFE tube between the AMS and the printer, one at a time so you don't mix them up.</li>
+          <li>Disconnect each PTFE tube, one at a time so you don't mix them up. Bambu's AMS 3H PTFE tube guide shows how.</li>
           <li>Shine a light into both ends. The opening should be round and smooth.</li>
           <li>Run the tube through your fingers, feeling for kinks, flat spots or cracks.</li>
-          <li>If an end is oval, grooved or flared and the tube is long enough, cut a few millimetres off squarely. Otherwise replace it with a new tube cut to the same length.</li>
+          <li>If an end is oval, grooved or flared, replace the tube. Cut the new one to the original length: a tube that's too long or too short hurts reliability.</li>
+          <li>A tube that's bent from heat can often be straightened instead: see step 5 of the <a href="/3d/monthly/">monthly walkthrough</a>.</li>
           <li>Push each tube fully back into its fitting until it stops.</li>
         </ol>
         <p class="more">Photos: <a href="https://wiki.bambulab.com/en/h3c/maintenance/ams_3h">Bambu's AMS 3H maintenance guide</a></p>
@@ -202,7 +205,7 @@
           <figcaption>Having spares on hand turns a surprise failure into a five-minute swap.</figcaption>
         </figure>
         <ol class="do">
-          <li>Plug the printer back in and switch it on. Reset the filter counter if it has one.</li>
+          <li>Plug the printer back in and switch it on.</li>
           <li>Note which spares you used today and reorder them.</li>
           <li>Set a reminder to order next year's air filter about a month before it's due.</li>
         </ol>
